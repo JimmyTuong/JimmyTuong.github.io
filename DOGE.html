@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAArbklEQVR42k27eZBl6Vne+fuWs91zl1xuZlZW1l5d1VXVrd5brVZLtASiG0ksEkICLMAxY5jBM3gCJiYwM4wxEY5xhB1hw58T2OEJDxgjsQ0IIRAeZLNIaGt1V9e+V+W+3v2e7Vvmj5Pdnoy4kREnM8/N833v97zP+zzPFR/92PcTBAFJkhDHCd3uEYQO6Xbn6Xa7SKlQUlNUOVVVYZ2j2WpxfGmRhcV5GklMFGq0UsI6q6SUVgjhy9LgvMN7f9Ia8z6l5LNKqeeCIJgVQpyXUrS9d94YI4xxGGMNiLedc5lS6mtSittKyb+VUt6QUhopJVprtFTaW+ss3nkPzlk8Amsd2bSgqiqiKCRphHgv+PYbl3nzO2/x1JNPsLi8xJvfeRvvPa1WE2stOssmDEcGIUCrgLt37yCEJ4pDojBhZmaexcUlTp48zcWLF2mkDQbDAb1en8FoyMrKsljszkmlpBVCGCEE3vuXnXOfsNZ90Hv/hHO+7b0FBN6XCCEAsNYJ5xzWOqrSaO/9szpQaB28X2uFEORKqdtKqW9IKf9ICPFl51whhUBLoZRU3qFcVRm8A6Ukxkicc1SVpSwM586eZWN9k7fevspLjYTZ2Rm2trZoNBbJsgzx/g+8gkAQ6AClBEKAEBJTGYqiREiBs54gjDhz5iyvvPIBnn76KbrdRXZ2d9Sj1VU7OzvLmdPHlhpJ4wfB/zdlWb5cVR5TWYw1FEXurDU+DCMRRQFCIKy1IopCpJQ4B8Y4wiBwOpBIKb33TlhrJYDWGiEEQoibgdK/Eyj1O1Jwo15sp6131jl8VlqmkynWObTSDAZDbt26yfLyUd546wpSWFZWjrO2ukYQBIzHE8TL738/Qii00kSBxjmH9RaJwDuPl5IwDEFAluUIoTi+cky8/5X3iw9/6FXXbLU69+7f/wUh+NljKytLSRJhjPHZtLJZUciiKMRkOhFxHNFIGiglEXjiKEIHgiDQGOMBSRSHSAFSynoT6h9455wDJN5LJRVaqUIr8dvSi38h8De9AuuRlcONRxMm44zKGiaTKbdv3eLq1WusHFuh3+8xneZsbW6iA817nnwG9eJ7P8iJE2dpz8zRbHcIkxQdRIRhTJI0MLYizwuEEGitCXSgsrJ0t2/f8Tdu3voxpeRvX7p44VPGuub+3oFNG02U1tLYUk6muRiORiLQmkaSYIxBSgjDkEArwkAhhSKKIoQEPEghkUrhnENrLbTWQkoptdZCKeWUlE5KEUjBs0qqn5R47b39OyGEkR4VaO29AOs8k8mU0jiuXbvGjatXmZ2dY3VtnSyb0kgTZmY6qJ//n3+Z555/nvPnz3P23DkWl47QaLRJWzPoICKOI8IgRmqF8ELjvPXeHm000s+Np9NfuvzWlflbt+6ax86fE81WS1pjRRgGSCkZ9IcYY0jimNFwCALCMEBJiVaCKAwPd5saH5xHSoE1hrIsa2yoDFVVHS6eFEIghVTeC2+FpKED/d0C8cMg3nLw0IGUUuE9CAHZNKPf67O+tgbe0Wm1cc5x9NgKRVGgfuZnf5ZmM6LbnWNxfo6V5SMsryxzZGkRhyDLSsIwEo1mS64cO26brdbrWTb90/Fw8GwrbdooarCxvae+/ca3xKVLF+jOz6GVQkgoywpjHPv7PfKqJFCaKA4JA4VWChkoPFAZQ1UZxtMMLzx4QZ4VgMBZh7GGQ3DFOkdZlsJYJ5VWXmlphVBHPPKnnPcjj/iawyOVlM46XxQFw8GI4aBPd36OdrvDfHeO+e48SmnUpz/z48RhRLuZEocBaZLQbiZ0Z+c5e+Y05x5/TLRbLdE/OHCra6s/j1S/dfTEqZZA2N7BnjroHwgVBOzv77PQnePF55+jKAu892TZlI2NbYaTKSqISOOYMNCHoAZSCkAwGGZsbe9z9/4jbt17wKA3ItAha+vrXL78NknSIMty9vcO2NjYYm93D+ccCCWs9VJI4YSQ0uO/T2t9Qkj5FY8rhEd6hNc6YDAYMJ6MaDXbGGvZ3tkGQP39//YfEOr6n4rjmDiKCUKFUpIoDMTsbFuePnXanTt//jeEVP/bnTv37cP791lcWFBPvucpOmmTW7duMM0yPv766zx+4TGMqzCVxTlHUZWMJ1MmWYkSnkBKkkYD6yxlaekPJtx/tMqtO3dY29hkY3Ob3e1d1tfXufz2ZeI4Zm1tnY3NTTY3t6jKkrm5OZRWmMoxneZUZSGc9ziPdd4976z9iPDi9xAi885JD955wfr6Gv1+j/n5ee7cuce9e3dRf++zP4lAkMQRYRASBAFSOoSQh53HOyn9bzSS+GeWl1eqI0dWVCNtyI31NcbjIY+fP8/Tzz7D6699Lx99/SPgLWEQEocx7XaLOEowlQEhiZOEKAqIk5iiKHm4us7D1XWy3PBwdZV79+8ivaeYZly7doUojtjb28MYw8rKCqdPn+Ts2dM0mynew2QypapKiqrEI8V0OpXeU1nrj1trv9s583sqkJlWgZRS+n6/z53bN9jc2CDPMjrtNtpYT7udkjRSglCBqAmLEEjw1jn3G0KInxFSmLQRBsdWlkiSkAuPn+dbb3yLr33j65xYWeHc2ZMc9A7odmdBgNaS/YMepsoJtEQHgiSOiaII7zwIUDqk1xvSH48YjwZM+n2K8YjpeMLC0hLzC4tIKXnyySc4c+YMURgwnYzIsxwQZNMc5xxhFNQs0BjiOA5arZZJ0+RFpcSfK6Ve11L2m2kqlpdX/HicMxz1OPfY48zPz6PlYZ8XQgKCMAzRWmtrjbHW/XwQiJ8RQlbW28C5iplOSlHmIOGxs+cYD0fcuH2bK1evMDPT4aX3vY+Pf/z7mOm0CKMAYwxhHOLHE8qigCTGOY/3vq42pRn299lcfcRw0KfZbHHx0iXCKEJ4z/zcHNlkyltvvsV0PEEIwfLyMipQBEFAZSp6wz5RGBKGEdMsR4eBVpoqDuMXnXX/Rkr1I61mUx8/ccx4D1IIxuMJxli0946Dgz7T8YQ8G7O/t6fStGFWVla+1zr3awJMo9HQSZIQhAFJI2F+fg4p+xxdXqbfP0N/OGB4sE9RGr7+zTdoNFu89pEP19TUOvACZy1FUVCUOVoLlFYkjRjw7G/vsLO1RavdopE2eLT6iI21NYo8J01TGmnMYDCk1+sTxTErKyusHD/BhQsXmZ+fpzIGLyTeQ6fTwVSGPC8CiayCMPiUMdWv5nn2q4uLXf3YucfNrZtXyfOMhYUF1Ec/9gmuXbvKn/zJF/jqV78m8yznyPLy0tzc3JeVUmlZFmIwGMiiyDEOtnZ22d7eZX//gIWFLt35eXq9AdvbGwRK05yZo6wM1nqUDqhKy3A4xnuPsYYw0CilmeY5j9Yecf3K26w9fEjaSJlMp4ymY7a3thF4xuMBo9EB48mQwWCA9xZrS3oHezx4cI9bN65zcNBjZq5LGNacRSlFVVUoVZM2JbUpiuLDURR9dfno0p1HjzaUVNIfP7bMwUEf/eU//xJ3bt1kdm6GY8dPiKLI7f/zB7//74ej4ZIQWJxTxlrSRoOFpSMEYczMfJe9vV3SNOXFF99LGAU4D1leMqdDisrz9tUbHPSGtJoJJ44dpdVOmU4mBKHCmIrr125y/dYtNtfXmOYZiwuLzC92ufvgPq+99hqmqvid3/mPNNMEEMzPL3Kwv8f87BLj8ZAg1BR5ydXLb1MWJT/4Qz9Iq9kkzzOiKCbLctJGinNOhmEowP8miItzc3ODb33zQDz7zHf5KGqgqqpGQ++dun3rur17586P7Oxs/69FUZg8z3RVVXjvcV6ws7vD6up9bt+6TpFlbG1v8ca3vo31HhWENFsdojglCCOkUIzHI5qNmOeefYq52Q46UOhAkSQN+r0he3sH7G7v8j2vfYSlI0tcv3aNVqtFHEVcuHiB7Z0dBsMh3teM7iMfeY1/+A//Ea12hx/7e59lb2/Ac88/TzNN6feGHD1+nGbaQgJhFBKFEWEYCCmldd61ojhoTsb5F7/0Z19Si4uz/ty5C4hLTz6JFFqYqhJJFLQQ4o3KVKeDMPRKKum9eJeFSSXq3l6UNBoNkkYD6SXzR5YJk5R2e4Z2u0MYBoz6A44eXeKjr32Y2ZkmQgiyLKsJjJfkecmVq1fwHuIk5Fd+5VdoNzvMzXcRwvPY2VOcOXOKg4MeRWlYWlzk+z76UTa29gi0JAg0RWY5fvIo1pbs7R6wurnNyvJRZtptBsMBadIgCkN0oL33zrXaqb9x/cH7/sk/+ZVvn3/8pPyB7/+E04GOaDSacm5+3qog+AUhxBmFMAK0VJI4jhBCkKYpeMmRI8sUZcZbb73BoN9HyIDxcESCptOW6ECTZVOGoyFLdp5GmhBFId47rA1wxlOZitnZFufPn2F5eZmrV6/x8vs/yObWDs04otVK0WFMVlqeeOoZysqglebGzZuEQUTQbuGd5fixFawp0Vpy8uQJOu0Og+EIY6t3hy+tNaGUwgN4tA70v4rj+ENXrrzNU08/iT55+qyYTMbOedE9dez0/3jqscfc8aPL6vjKCrMzbXSgkEKSFzmD/oA7d+/ypS/9KYN+H+csWWmQUUI3TUF4egcHOGfJy5IoSZBS4K1DSo9EUrkSHShG4xFvv32Nty7XU9ri4gqlUeztrJGkLY4cP8PxlSPYqmSpO0eapiRxBAjiRsr27j5Xb90kTRrMdtqEoSGKY+ZmNcYYhILqUEuQUuJBIaTNsuzVKAo/HJXRV/70i19U+ud+7ufUYNA3N2/d+eGbN+903/zOm7bf78uyqJidnWGaZ+zt7bGzvc3G5iarjx4i8OgwJs8zhBREcQOAoqjH5rIs8R6UVEgpcN7VL+rvEoWSkiAIuXLlOpYHNNMWT7/nSXrDozy4e59vfusN9vZOsdBdIIgbWBGwczBEKclspyIMQpaPpAhfj9dhGKKUIAwjhIipquqQh1jKsqxnbe+9s440bfx3cdL9StpoCV0Z42Zn5uSHX/3ATz/7zJN+fWOTaVaxt7/H9u4ORVFQVhVCCGZmZ5nrLrCzvcn9OzeRSqGDgDiKAIdzFiEkAlBCYK2lKi3x4dgLjlrbCwmCkA+++gHmF46wtr5Jp9Oi2YhZWnyR4WDEnQfr3L7/kElW0BuOiJKE+bl50jgiOtQwlVYI4ZFK8s6XlLWWEIU1CcM7hJRkWU6eF2o8Gfsg1D9AqY+A3NLD0dSdObn43u5c6/njx476p554QpXGMhpPwQuqyqC0Yjqd8uDhKrfv38c6T6vVZtCrUEqSTcZY4YmimDBMaDebVHmBEpKyNCilahCVoi5H73HOE8URFy+eZ3Zulv7BPlpKZmc7LC52OfvYGS6tn2U4zpifn6URJyRxhFYSrTTOu0Nt0QMef3jIjXU4Y1ECtBSoMMB6QDh6/ZE4OOgZJWXqtP7xsix+TU6Lkv5w9KmirGSRF24yniC8ZaaVEgcKKRz5dMJoNKLf72ONpZE2MNZirSHPc6x1eO8RQmKtwTqLDgKsq68bYymKEmNqAdQYA4ApDWkj5MTxRY4eWUArzWg0xXmL94aV5UVOHV8hVgprSvIipyxLsiyjKiuMsYeLUHcqrSRaQKglSoCzFc6UCG+JghCtA3Z3D8RkOiUI1Ke0lkqPx2O139v/UBQp5mY6Ig5DqsohpMFLgVSiFjZNgReeOEnw1uGsRSkNOISq5TJrLVoHCCmRUlFWJdMsI81jEPVigKCqLM6BjGrxNVCC5eUFWq0mo/GE6SQnikJMZRAe0mZ6yCQtprIIAeoQ3Jyt27MUHi0FQigEHiUU3gcYZymMp5oaGmlEp5PKTmeGo8uzTzvvj+osy45Op9MLvV6PKNAyUAqPx1uLlBKFPFSKBbOzs4yneT3eHoJcGEZ4PFmWEcfJu5K3w2OtZTyesLQwT5IklGXJaDTGe4HWUFUlQkhCHVGZkiSJCAJFWVYopYiiGCEU1jlMVSGlQISH9/cOqepdV1qgRS2BSQTCOxCeUEeEeMy0AFFSlsWhzihdtzvfDKPGyxrPB61xbSGkK8pSTqZT4jh696zWIpwiUApr61IuigznLEVZoKxFOZBBDWwAZVkSRfU9yqLEVBU+DhFCEMcR3nu0DgiC4N2BSSDx3qKkYqaT4KmFzfps12e53gmPtw5kXfZKChQgvEcKAd4jEIfVYTE4dKBJGwnjyZiiNEilfHumQxA0XtNKqfdkeUF/MPJxHJFEEWVZvrsA3nkqa/DOY8qS/d0d+r09svEIYwxRlKDDkJmZGbQODq9FRFFEZexh96HGBa2x1uC9J88znPM0m416x1CArHmHlFhr6zryHuFrlBdS4nmn5B316Qe8QHgOgbF+P+8A73ESjLOUVYkUkihOkEqLpNFkdmbuaV1W5fNhEOKME0VeMZZTWq0GSZJgrWWaT6nKkoPBiLv37nGwt81kPMJUJUJAFIUsHjmCiiIGgyHOwczMzLvVowNNGAR47ymKguk0xznPdDqh0XAkSYSWCmPqbuEseFf/7TvdQ0n5jkx+uCAOKQBrkSisAEvd7oR3eMDgDxfDk00LsmnBdFoQxyGnTp0Ux48dIwyT89paO6eUIIwC8iIjDlXtCAlBEARoHVCVYzbXN1l7tMrm+jqT4QhTVTTaLRrNDs3ODOPJlEajSZwkJFGM0vrwHB9WgvQ45+qH9FVtxmiNkB7jSmqRSKNEPW+80+Kc90hRO0zO2xoHDpuflBKHf3exvQMhFFIJPDVulUWBNTVwNtKYmU6Lhe550UobdDozbS2lPKeVJkkSEWh5yKgUxljyvGA0GnHnzm3u3LrO+uoDinyCcxVJkpI220RxyngyZX6+SxRF9Po9yiKnEaQkjaSWso1FaY9SQY3SUpBnJXlWsGcM1hjanTbaQ4UnDAJwIA4ftjJlDXzOArI+It4jhcbjagYkFELVO+6oF8BWBgeoICRC4REUeUm71abRaCKRXidJ0p6bnyOKQhGGGqU1CIF1DmsNw2Gf/f1dsmwIVHhfEYYhjaQBDryzzM/OE4Yha2trICAJNHlxyMiiCCHr+2kNgZZ4X6vQo+GEoshRWrN/MODYsWWCQIPncBHqTvKOK+W8w1pbY5MXeOnAO6SSVMbgbF1hHGKOs468LOj1R5RVzVJv3LjFgweCpaUlokgLHUWxd9YJayy5t3jvkFVd/kprFha6SPkkk+mE9bVH5NMcpQMG1QHGeTqdDjOdDps721hraTab5NMRMgiw1jEaDGi1GoRKYW2FFzVACVkfu8XFORrNhLcu32RjY4eTJ4/VPARDEOga+JzDVA4v6nK31mIdCFHjhq3qtmmdpShLiqLCOVvjmPNUlaGoLNMsZ3tnm8tvfp0rV69y4eITyDs3bwmcI9AajAPrmI4zdrb32N87wDnB/HyX48dOkiQtirKi1+9TWcPC4iKnzpyhMBWdTodjx44RRiF5njMYDGi326RpE32IB3EUk8QpadogjkOazQZRHNKINI+dPsrmzg7be/tMs5xJlpMXFQ4BSuJlje7CK/7/GgXev0vClKqFUvCkaYoxFQBBEBDogOFwjFKC2blZTp06xczsDPqP//B3wXk+8+lP4myF945GM6HfH9IfjCidJwkCRqMhk8kY5z2nzpzj6MpxsjxnvruAkJrRaEyj0SBNG9g8Z25hiXarTXumTavZQAiPRwISJUErgUAR6BBrDTOdFnGccP/+I1aOHqHdbuKpJ8kwVLU9LmtOEOgQYw3W2Jpu23riq3mBJgwiqtLQOxgyzUvyvGBrr8/DB/e5f/8OeZZz9uxZnnrmGbR3mfnWN76mL168xPnzp5npNNFKkU0KinyP9fUN1h4+4PJb32Y8mXDu4hOcv/QUWxtbbG5u8J+/8peMxxO8r0vuiSffgzGG1QcPeOqpS0RxfNjiauyunCEMI5QKmeYZoTFYZ2g1W7SaKddv32daOFaOdlman0UQI0Qtof/XYEXNL97hKtbWM4aUisFgQJblWGDQH1EZgxTQ6/fZ3NpkMOgRxzHew8L8PFoirm5tPnj685/7LffMc8/JKAxYX33IsD9kmk0ZT4YMhz3a7Q6PPX6BhSMruKpEVDmTYY/peMSFCxfp9/rs7uxw7e23WF5axiPY29thmmVMx5YkCVlcmD9Ug7e5d/8RQioeP3+aU6dWGPR6LHbnaEQh3/7WtxmfP0v05AWiMKYsLaDQuh62eKfFlWVNhYREylpprqwjKysK48hKy2Q0YHFhDmMq6tSJoKyqmqobg1ZaTqSUrD68zcb6Gu976SWszbn38DYnT58niCPmFxZoNFvMdZdoNFK8KZmbbdNsNIjTFh/4rg/x5ptvUZUVvd4+w0Gf8xcvMeiP+Nu/+Tp7uzs4b1k5skyYhCRJyte//k36/QMe3r1EZ7bN+XOneOY9T/DSc09w9+4dbty8TZLEOO9Z6M6ipMZZh3UVSmqkAucgL3KMNeAlzkN/MGKa5QhZk6jpNCefFkyGI7Y3N8B5kIpJXtAfTyq1sLDwdFmal5zzztlCrq+t8+zTL3HxiYusbmxw9vxF5rvLdNpzdLtdZudmkEqSJk2kVKyvbxAnKUEcU1mY6y6y1F1gY2Od4WDArevXWHv0EGsNO/s9sumEt958gxvX3qa/v8d33nyTJy5d4Hs+9AreFiwuLdBqd7h56zb9fp9GnBAGqp4HlERIDuMyNfnJ84KqtEynGf3BoHZ8paYoCvq9Pr3+oM4J5BXXLl8mn46Ymem493/wVaFFeE0dP3HsdFmWHw91xNxcV+TFlL/7xrf47I/9BJ2ZlDv311k4chSlNUmSkKYprTQl0Ip2Z4a00+H6jVs45zl1+gzPPf8CRxa7fO1v/pqD/T2cr8jzjNFwROUs165f5/Llt5ifnyOrCk6dOcHP/aP/njg87ELes3RkiaSRcu3GTYI4YbbTIc+nAMRxXEOpklhTEyNja/PFOU9ZVvV0eki7p0XGaDRhdXWV8ajHeDyiMzPjvuvVV+VoOPlb9fQzz0x2d3d/2lobnH38KY6fOcfuzhr3767zi7/0j9nZ2eDuvYe0ZmaIwoAkTmg2mwShotnp0F1Y5MyZM3S7XWY6bYJA8X//u99gf3eHsioYDAZYV1tWN25cozM7x6VLT9LtznHp0kV+7DOf4djRI1hTIaSsF8E5Fo8s0ZmZ5eHqWv3gSVx7l4dzhQeKohZFxpOMIi9xQlAZQ5blTPOCyWTKwUGPne1NNlcfsL21jkfQXVzkvS++T3z1b7/26+p7X/vY8P79e5+xVblQVc499vgTYn52hm9+46v0+1M++9kfRUlJWRmiUNdUuc4KEQQ1cyzLijCKiMKQP/j857h78xpKCypTMZ0WPPH0Mzz3wgvcvH6Dj3/847zw/Au88PwzfPT7XufI0gLCewIV1KRWAUiQnqWFReZmF1jb2iSbTkkOVWYdaCQSYyyD4ZBpUVBay87ePllRMp5m7O332NraYW93h831VXp7W0xGQ1qdWS498bQIdVR8/vO/+8u6u3yiXFo6+tXVB3cv7u9tukf378lnn3+OtbWH/PZ/+Lesbzzihz/9aZ55zxGEVBRVhTFVzc6MpyocUZTQH/b4ypf/gpvXr5A2U5xzeAxhHPDyB97PsD9ACYWKGhw7cZzlxS5VVRAFEh8ovASNxKGYWIcQDgfMdGc5c/YMt27dZmfvALygsJ4wjMiznP5gxO7+Afu7e3X0bTRkun/AZNrnYHOLvd4e49GISZkRJSneGnfm7GPy8uXLd/Z21u7oR/cfsXLs1B+uPnr4085X8trlbzPTbvPsC+9lcLDHX33lS3z9a3/D0eUVlleOE6cpjTQlUJpsMsZbQVll3Ll7nd7ODu12SlUWKAnSOd77wgu85+IF/t+/+E/gDVffeIOXnn2SbruNjAK0FFBVyNKArgcnN8zwRYH0jmgyYmlng2Cwz/DuVQ7yDBnFNNKUNNC08hzd73OkzCnHB4gyx1vL2njKzqggqip2Q4EMm1gB89051+/ty69+9a++eGSpW4pnnn9ZHD9xMr5548qVPMtOqzDxKmrJx55+mmaacuvaZfZ3tjFVQTadgvckWmO9RUcRCI3x0AgUWkoqoRDpHCaMaTRTPvb9n0S05vjO1Zv09rah1ebS6Qv8XHaVY9NtjAjRAlxWUgpNcOEioj8mX7tDEIfI6YTJ/gbeFGTZhIMspzetSNOYtoCm8HTSmEQpJsWEUenYrxx9J3loJDcqSz9qMzCSrMzQQeSF1O5gb++pRhJfE+fOndNpq2uKMP7VTEb/1MUzpoybegwEUYJWAaUxlEGIVJog0EjAEkHSREUNKgTGGSRgVADpHMJD5C2hEkwzSxAGEKcMvSMpLf/q5v/FK9ObeBURaU3amaW0lipswqkL7H37r9FRwGgyoTzMA+fWMbSwWxq0dCxGEfOBpqUcTW+ptGBETBk0WC8rrhxMuDLNqaIW49xgcLYqC5nn+X9JksaHvfdKW2vdaLiPSGd/0yn/S9V0N9DJwEeVFQKJCwPiVhfnYgqhqaqQkgDRTAm8R+QWRI5EMpUxCoiG+5wWYxrCspGVRHGLsdFcUinz8y2ujSJ8a4ZxKUF4xlXO7sEenSjGjvqM545yX8UoB/HKaXSckFnPqDRUKiBSEiEVZaOBOHqUmYV52N1GCFg89Tj7rkI+fER05S7tzVVurK5iCovUAjwiisJ/I4THmEpo55xz3qrIFndj4T8XOflTvrTGSallmBAGAWXtlGLRnJ9JuXhinj+83SP3DYQvOD+bcjTW/Of7a3hf4oqcVjMkThWOmLww9IOIS8cXOdJUvLm1Q3bxGSp9lCKrEFoiXUVvbx8dafQTz3HkhZdAazpLR0iSJuOsoHAF48GUMh/jpKfVmmVmfh7fnqGrE3pbD5mUJQd377L+4CGraw/Z2t3FW0EcR66sSlUUxW0pxR+AF855o621KC29L3KBcf/Mq/ATpc+aOkq8FEII5/HFFO9AN5rkQtKrNJUKOJFYxtazNhyz05si8pzHW4pJGPMtI3Flizhu8IsfvMgf3B3ym3fGaGmYZI7i3DOce/5YrQCFMeXeLvtvv0UpBcXsPMU0Q8ch0kPkLEmgGQ+m2NGQvNcnK3Os38JHIWvjCXdkQL6zzvr9e2zv7LA6GLFjDGMclZO1QlprCb8cx2nebLbUYNC3WkpJoJVTClXZ8k7l7L/wUfx/pGFgrBR6XGaISNDwOZaUzYnj3qMBgRS8frTFzb0pf7U5ZCIcxB1mjs0RuICHB44kUcy0muiwhVUOGoZUeSba4nwADx+yt7NLub2P298i29lgz+bsVOCmGSkO4x1TWSLxxI0OZtKnGk4onSe3lmFVIoOYXlExLXN8s4NcmK91SGcJrEVlpVVaKmf5cpIkv9topKqqhUrE+fPna3EBL5xBZqVXqt280pxZODe13lVKyTBqUgURbuYoC+1ZpnHK/VLQxpLlEzpJwlNHj/KXuyOMUuAavLTS4NOXFvmXb03YKRxCKZ7oxnzPSpd/e6PPL+78Jz5268/oW4tzFisdEwN74z47uWc+jZjTjhnhmQkc0oPRDZrtNplTbFnLsLBkZcFYxoy0ZpLn9EvB6jhjlGcsHF9hivR37txznU4ThHxiNBzdAiHiOHZSKrS1FmsdQnqPE144Ubqq+KlAir8JvfSynIokjEQetLB4pLe0Tcm8dRwYj/UBobPM6BwlNKFKcWnI2Id84UHBwAR897E2m2XOnbFh8nAHMS2xw21S2SOIU/LSslVJdoyjUiElFiM0hSnZ1wZdQYVi6C1zuWESRhxEDcokJDcVmYzpG0eeGLJJRmd2lmJ/n1de/RD3Vjft6uqmNsb/wnjcv9loJCoMY1uWVS2153lea+9aEYaxU94pU1Z/V4xH/0sYN34tDuPKWALKEucm3C8ypBAEcZNlBYQt1grF797exus2P3yqy7rXfH0PsAopClaCjMrC9bxiwyt8HBEkc2QzS2wTUnZCDqxkUlQkVMzFMzQXlkhm2swtzDLfO0AiOf7Uc0z2DlBekLabmMoyGAyocKQHA7Y312kbz73VNRaOHeOV73rVbP7+F3WWTX+/1Wr+ere7qLTWdjqtB6tGo4GuzYR3nF1HZSprvdC9/d1fl0H4TDo7+/cLLSopZCCFJMo1l44f4ebI088c5GNm44DTaYMrxZSv3LhBGbYJW0vMe8WO13z+/gDnHMszEa8stfm9W30WP/b9nDv/Q3StxnjNxsYa6foqcnuL7tkLBItd4jil1WrD5gaxlPhTp2kMB8T9Ef3RCFf2CZwk29xh+ugRB1tb7Ax7bA17fPonf8q2Z2Z1I22+rZT6mSROZJbn7h0t0RhTR2jEoeUEUJQFprJ4IaySSmrJ/5ANh5eK0L0Y4EyohI7DJu1AIqspZVWHoo+qlKYKCUZ9ChWSi5xACNJoETGsiNIGXhhsJtmeGIQx9GUL1Z5H9/uU/X3KnT1Gj1ZJBgPWplfwcUxbhrXqMR3R9PWUaHsHZJMJk2zAeJKxvb/PwWTC5rRgoCTrvR4vv/aa++AHXlFSBb3HHnvss08++UTv6tVrSkjpkjim2WwyGo2YTCY1BjjnEFJgrK31diG88EZIW011IF/X3vx5nmUvZpWvZGyDr1+dUoqQlVaCjzWPxiNWJyXSGM7Nppiowf1pxt3pAzySE0HKXBrxV3sTdvaGkM5w5y/+jJtfuMxwMGaa9dgajdgdjWkJR79wWAuzAXRCQYgH4SEQTIRiWuTgBVbEBB5KWzDxhrFVdE+esh//4U+q2fluLwyar6dp4+0Xn39BHTt+3P7RH/0JYRQyzaaUZUmSJOjKGNRhBTjnkUIhAW+cs8rIZtrslda8Xpbmz6VUL1bTYRUFOrDG431KlLQIrORIM2SiBdvjIVJFCCYsBZIDqXmwC/f2+zTjFh978jT/ZTNn99oNhtt/ShCFBDJAZQ4zqZgEEIoQHzgi6WuTQ8BYBFir8NJj4zYDKyjjBn0pKRpt9KTCTCfmhz75SX3hwpM9JYPXG43om0GU6Dt37psf//FP8+abV1hbW8PZikYjqeM6zlpCHdQ2q/dI6fEIvHdEYeiklNIb18Pa13HV/ym8+Ewrlk5YwySbyHFh0EHIhROL3B2V3M8UTCqSZsQrp4/wlT3LgZWQTTgeBjzWjvjqgy18pJFByjQO2dcpg4bEdRQmTkjitPYMgwDX6RC0mzTac0SdGRrtFoUTDMYZgyxn8ughbm/fD9a37ImTJ/Wr3/O931Fa/wOtg+8I7/XM3IzJyoq02eJTn/oRPv/5zxNFklazSb8/rNPi1tXHQB1+fqeWsCWBljhXujwvpbW+F4Thjwqlr1vcP/WVoYE3Rxa66kE/E5cfrDPQMUljhtNzEbfKgC+uDilUzIm5Fs3FWa5PBP/88gj8HD/wwQ9ztFpk2kiYP3uJ5bw2QoZVgY5i0jQlbXVozyzQbjfJR1NMXjIYHLD98B6rewc8fLTK3s6unUwnyhSl/synf+zznU7nZ4WSvTBQytvKJEnMJCt58603efnl9/LHf/wF1lbv00hSOp2ZegHcYZZHqdqb986htUIpga0qhLcuVFK4IhciCH91NDBfs0L/O6Q/mk9HSKHtxDhllKdZjDEuBWswhUcqR+hbLDYCbkwVaTrHJJuiVk6QnjiJH/XRx07idneh16OsHKLwCFtietsc3HjAw+0tJpMJd+/eZutgh4PxhP3BwOVVhQxDlePLT/7ET/zjp55+6te9c2illBLeCg/tVpMoTLl9+w4ffPVV3ve+l/ncg7uAZTIdo2uj8b++3rGZBLWkVRmLEhIdBr6oKu8c2knx5zrgWWv53x9s7fysU1Fw5vhxN3DOb+e5fHAwEUZZnjjZJW0v8o2NEXcGE3TQ5NJKg7e94MZ33ubq9Q2mW6sY5xn199nv7zOejPCVRwtPaCswJf0qxydN9gdDP/I4EzdpJFKFSYON3uBLjz//7C++/F2vXikKI9NG7JVSVgiBEoIkCnHesrW5S1UannrPe/jCHzdBeKwt0e+YDHWMra4GKSXOO8qirD/VVeZYU6J0BK403qGEtzso/T9FQv0HY7J/1l+//71Rs8tinNIbbpmAQGxOd2XUXBeaCB2GiGSWe/cNRTLP3vYWb7z572log3F14qyOO0imXjAS4CuL0trLsM76zhxd1maSqWFRYdFXSh388wvPv/gff+gznyEKYiWlsBwqxnV6xDMajYjCiCrPmU4y0rTN/HyX/f0t4jiuKwBAqdo1sYfhKOcc3jmkUochyArpJAKJdFhvjZAqkGEYfd0gXzPOvRb54idmvf6Ez/NWZRzlRFHu3HezOvDEkShkKsbpnODIBUozpp/OUozXQSqiqFF7gdbijHBTa6l0wtR5OR2XQgop7XTkMmf/soLf7OXD31k8eab87u/7ATk7s0DtnDugfgarBJVx5JXBWMPe/i55mZMXBeIwkSIEdQW8k8h4hxO867lR/0IQhIfXwJoKqQIO+ZTFSdmMEp+Z7MsiV182wq+0pPzRQphPUEyfJkjazlmK/j6tKMPlB/SNp7AZ3zFNmr0Ci6eyA1QYEoYaqWM5dpCbCosqBkV1a5KPvySD4LeEUm+LIODoqZO875UPqGarbZXWhzEJwaFhTFEWWCOxDgb9PjoM2NjcIgxbXLx4kbVH9+okOYdRk3cqAHg3cmKMefezPe8EnKC2poSgtqkQzluByydqnE1ROlhvpM1/jedfq6I8FbripaIov1tZ+2yD8vHO3Hx7oRv5E6YSreOnWTq3QGe2RRDG6ChG66By1r29Oxjc2dk7+Mvdvf2vmvHouh30zXAyQkotTq6cUo9fuGRnZ+ds2kjqbMChPV7HZgVC1NmkjfVblGWB9xV/89df46Mf+0FOnDxOGIYURcH/B34KCINubzr7AAAAAElFTkSuQmCC" />
+    <title>Map yếu tố tác động DOGE</title>
+    <meta name="description" content="Bản đồ 9 kênh tác động lên Dogecoin qua khung đọc vĩ mô: Fed và thanh khoản USD, beta với BTC, đòn bẩy phái sinh, Elon Musk/X Money, ETF, động lượng meme, lạm phát cung, pháp lý và sốc phi kinh tế. Cập nhật 30/11/2026." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
+    <style>
+:root {
+        --bg: #eceef0;
+        --surface: #ffffff;
+        --surface-2: #f4f5f6;
+        --ink: #16191d;
+        --ink-2: #3c434c;
+        --muted: #626b76;
+        --line: #d5d9de;
+        --line-strong: #b9bfc7;
+        --amber: #b06f04;
+        --amber-fill: #d98a06;
+        --amber-soft: #fdf0dd;
+        --pos: #14743f;
+        --pos-soft: #e2f2e7;
+        --neg: #c23333;
+        --neg-soft: #fae7e7;
+        --mix: #9a6a06;
+        --mix-soft: #f7ecd2;
+        --unk: #5d6672;
+        --unk-soft: #e8eaed;
+        --shadow: 0 1px 2px rgba(16, 20, 24, .06), 0 8px 24px rgba(16, 20, 24, .06);
+        color-scheme: light;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0d0f12;
+          --surface: #16191e;
+          --surface-2: #1c2026;
+          --ink: #e9edf1;
+          --ink-2: #c3cad2;
+          --muted: #98a1ac;
+          --line: #2b3038;
+          --line-strong: #3d434d;
+          --amber: #f5a83c;
+          --amber-fill: #f7931a;
+          --amber-soft: #2c2113;
+          --pos: #4cc07a;
+          --pos-soft: #152a1e;
+          --neg: #f07171;
+          --neg-soft: #2e1a1a;
+          --mix: #e0aa3e;
+          --mix-soft: #2b2312;
+          --unk: #a7b0bb;
+          --unk-soft: #23272d;
+          --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 8px 24px rgba(0, 0, 0, .35);
+          color-scheme: dark;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 16px;
+        line-height: 1.55;
+        -webkit-font-smoothing: antialiased;
+      }
+      .mono { font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace; }
+      .wrap { max-width: 1280px; margin: 0 auto; padding: 0 16px 64px; }
+      a { color: var(--amber); }
+      a:focus-visible, button:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+
+      /* ---------- Header ---------- */
+      header.page { padding: 28px 0 6px; }
+      .kicker {
+        font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+        color: var(--amber); margin: 0 0 8px;
+      }
+      h1 { font-size: clamp(26px, 4.6vw, 40px); line-height: 1.15; font-weight: 800; margin: 0 0 10px; letter-spacing: -.01em; }
+      .lede { color: var(--ink-2); max-width: 78ch; margin: 0 0 6px; font-size: 16.5px; }
+      .snapshot-note { color: var(--muted); font-size: 13.5px; margin: 4px 0 0; }
+
+      /* ---------- Stat strip ---------- */
+      .stats {
+        display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; margin: 20px 0 22px;
+      }
+      .stat {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+        padding: 12px 14px; box-shadow: var(--shadow);
+      }
+      .stat .lab { font-size: 11.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 0 0 4px; }
+      .stat .val { font-size: 20px; font-weight: 700; line-height: 1.2; margin: 0; }
+      .stat .sub { font-size: 12.5px; color: var(--muted); margin: 3px 0 0; }
+      .stat .val.down { color: var(--neg); }
+      .stat .val.hot { color: var(--amber); }
+      @media (max-width: 980px) { .stats { grid-template-columns: repeat(3, 1fr); } }
+      @media (max-width: 560px) { .stats { grid-template-columns: repeat(2, 1fr); } .stat .val { font-size: 17px; } }
+
+      /* ---------- Section scaffolding ---------- */
+      section.block { margin-top: 34px; }
+      h2.sec {
+        font-size: clamp(20px, 3vw, 26px); font-weight: 800; margin: 0 0 6px; letter-spacing: -.01em;
+        display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;
+      }
+      h2.sec .tag { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--amber); }
+      .sec-sub { color: var(--muted); margin: 0 0 14px; max-width: 82ch; font-size: 15px; }
+      .card {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+        box-shadow: var(--shadow);
+      }
+
+      /* ---------- Map ---------- */
+      .map-frame { padding: 10px 6px 4px; overflow: hidden; }
+      .map-frame svg { display: block; width: 100%; height: auto; }
+      .map-hint { color: var(--muted); font-size: 13px; margin: 10px 4px 2px; }
+      .legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--ink-2); margin: 8px 4px 4px; }
+      .legend span { display: inline-flex; align-items: center; gap: 6px; }
+      .legend .sw { width: 22px; height: 0; border-top: 3px solid; display: inline-block; }
+      .legend .sw.dash { border-top-style: dashed; }
+
+      /* ---------- Detail panel ---------- */
+      .detail { margin-top: 14px; padding: 20px 22px; border-left: 5px solid var(--amber); }
+      .detail .d-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 8px; }
+      .detail h3 { font-size: 20px; margin: 0; font-weight: 800; line-height: 1.3; }
+      .badge {
+        display: inline-flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 700;
+        padding: 4px 10px; border-radius: 999px; white-space: nowrap; background: var(--surface-2); color: var(--ink-2); border: 1px solid var(--line);
+      }
+      .badge.pos { background: var(--pos-soft); color: var(--pos); border-color: transparent; }
+      .badge.neg { background: var(--neg-soft); color: var(--neg); border-color: transparent; }
+      .badge.mix { background: var(--mix-soft); color: var(--mix); border-color: transparent; }
+      .badge.unk { background: var(--unk-soft); color: var(--unk); border-color: transparent; }
+      .detail p.desc { margin: 6px 0 10px; color: var(--ink-2); max-width: 95ch; }
+      .detail .src { font-size: 13px; color: var(--muted); margin: 0; }
+      .detail .src b { color: var(--ink-2); font-weight: 600; }
+      .vtag { font-weight: 700; }
+      .vtag.ok { color: var(--pos); }
+      .vtag.no { color: var(--neg); }
+
+      /* ---------- Fund table ---------- */
+      .ftable-wrap { overflow-x: auto; margin: 10px 0 12px; }
+      table.ftable { border-collapse: collapse; width: 100%; min-width: 640px; font-size: 13.5px; }
+      table.ftable th, table.ftable td { text-align: left; padding: 8px 10px; border-top: 1px solid var(--line); vertical-align: top; color: var(--ink-2); }
+      table.ftable th { color: var(--muted); font-size: 11.5px; text-transform: uppercase; letter-spacing: .05em; border-top: 0; }
+      table.ftable td.tk { font-family: "IBM Plex Mono", monospace; font-weight: 600; color: var(--ink); white-space: nowrap; }
+      table.ftable tr.closed td { color: var(--muted); }
+      @media (max-width: 700px) {
+        .ftable-wrap { overflow-x: visible; }
+        table.ftable { min-width: 0; }
+        table.ftable thead { display: none; }
+        table.ftable tr { display: block; padding: 8px 0 10px; border-top: 1px solid var(--line); }
+        table.ftable td { display: block; border-top: 0; padding: 2px 10px; }
+        table.ftable td.tk { font-size: 15px; padding-top: 4px; }
+      }
+
+      /* ---------- Chart ---------- */
+      .chart-frame { padding: 18px 18px 10px; }
+      .chart-frame svg { display: block; width: 100%; height: auto; }
+      svg .grid-line { stroke: var(--line); stroke-width: 1; }
+      svg .axis-lab { font: 500 11px "IBM Plex Mono", monospace; fill: var(--muted); }
+      svg .price-line { fill: none; stroke: var(--amber-fill); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+      svg .price-area { fill: var(--amber-fill); opacity: .10; }
+      svg .anno { font: 600 11.5px "Be Vietnam Pro", sans-serif; fill: var(--ink-2); }
+      .chart-note { font-size: 13px; color: var(--muted); margin: 8px 4px 4px; }
+
+      /* ---------- Factor index ---------- */
+      .index-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+      @media (max-width: 860px) { .index-grid { grid-template-columns: 1fr; } }
+      .igroup { padding: 14px 16px 8px; }
+      .igroup h3 { margin: 0 0 4px; font-size: 15.5px; font-weight: 700; display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+      .igroup h3 .net { font-size: 12px; font-weight: 700; white-space: nowrap; }
+      .irow {
+        display: flex; gap: 10px; align-items: flex-start; width: 100%; text-align: left;
+        border-top: 1px solid var(--line); padding: 10px 2px; min-height: 44px;
+        color: var(--ink-2); font-size: 14.5px; text-decoration: none;
+      }
+      .irow:hover { background: var(--surface-2); }
+
+      /* ---------- Unknown questions ---------- */
+      .unk-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+      @media (max-width: 980px) { .unk-grid { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 620px) { .unk-grid { grid-template-columns: 1fr; } }
+      .ucard { border: 1.5px dashed var(--line-strong); border-radius: 12px; padding: 16px 18px; background: var(--surface); }
+      .ucard .q { font-size: 32px; font-weight: 800; color: var(--unk); line-height: 1; margin: 0 0 8px; font-family: "IBM Plex Mono", monospace; }
+      .ucard h3 { margin: 0 0 6px; font-size: 16px; font-weight: 700; line-height: 1.35; }
+      .ucard p { margin: 0 0 8px; font-size: 14px; color: var(--ink-2); }
+      .ucard .when { font-size: 12.5px; color: var(--muted); margin: 0; }
+      .ucard .when b { color: var(--amber); font-weight: 700; }
+
+      /* ---------- Timeline ---------- */
+      .timeline { padding: 6px 20px; }
+      .trow { display: grid; grid-template-columns: 118px 1fr auto; gap: 14px; padding: 12px 0; border-top: 1px solid var(--line); align-items: baseline; }
+      .trow:first-child { border-top: 0; }
+      .trow .d { font-family: "IBM Plex Mono", monospace; font-weight: 600; font-size: 14px; color: var(--amber); white-space: nowrap; }
+      .trow .e { font-size: 15px; color: var(--ink-2); }
+      .trow .e b { color: var(--ink); }
+      .trow .st { font-size: 11.5px; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
+      .trow .st.hot { background: var(--neg-soft); color: var(--neg); border-color: transparent; }
+      .trow .st.open { background: var(--unk-soft); color: var(--unk); border-color: transparent; }
+      @media (max-width: 620px) { .trow { grid-template-columns: 108px 1fr; } .trow .d { font-size: 13px; } .trow .st { grid-column: 2; justify-self: start; } }
+
+      /* ---------- Scenarios ---------- */
+      .scen-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      @media (max-width: 900px) { .scen-grid { grid-template-columns: 1fr; } }
+      .scen { padding: 18px 20px; border-top: 5px solid var(--line-strong); }
+      .scen.good { border-top-color: var(--pos); }
+      .scen.mid { border-top-color: var(--mix); }
+      .scen.bad { border-top-color: var(--neg); }
+      .scen h3 { margin: 0 0 2px; font-size: 18px; font-weight: 800; }
+      .scen .zone { font-family: "IBM Plex Mono", monospace; font-weight: 600; font-size: 15px; margin: 0 0 10px; }
+      .scen.good .zone { color: var(--pos); } .scen.mid .zone { color: var(--mix); } .scen.bad .zone { color: var(--neg); }
+      .scen p { margin: 0 0 8px; font-size: 14.5px; color: var(--ink-2); }
+      .scen p b { color: var(--ink); }
+      .scen .fine { font-size: 12.5px; color: var(--muted); }
+
+      /* ---------- Crash scenario -70% ---------- */
+      .crash { border: 1.5px solid var(--neg); padding: 0; overflow: hidden; }
+      .crash-head { background: var(--neg-soft); padding: 20px 22px 16px; border-bottom: 1px solid var(--line); }
+      .crash-head h3 { margin: 0 0 4px; font-size: 21px; font-weight: 800; line-height: 1.25; }
+      .crash-head h3 .pct { color: var(--neg); }
+      .crash-head p { margin: 0; color: var(--ink-2); font-size: 15px; max-width: 92ch; }
+      .crash-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border-bottom: 1px solid var(--line); }
+      .crash-stat { padding: 14px 18px; border-left: 1px solid var(--line); }
+      .crash-stat:first-child { border-left: 0; }
+      .crash-stat .lab { font-size: 11.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+      .crash-stat .val { font-size: 19px; font-weight: 700; line-height: 1.2; margin: 0; color: var(--neg); }
+      .crash-stat .sub { font-size: 12.5px; color: var(--muted); margin: 3px 0 0; }
+      @media (max-width: 860px) { .crash-stats { grid-template-columns: repeat(2, 1fr); } .crash-stat:nth-child(3) { border-left: 0; } .crash-stat { border-top: 1px solid var(--line); } .crash-stat:nth-child(-n+2) { border-top: 0; } }
+      .crash-body { padding: 18px 22px 20px; }
+      .crash-body h4 { margin: 18px 0 8px; font-size: 15.5px; font-weight: 800; }
+      .crash-body h4:first-child { margin-top: 0; }
+      .crash-body p { color: var(--ink-2); font-size: 14.5px; }
+      .ladder { display: flex; flex-wrap: wrap; align-items: stretch; gap: 0; margin: 4px 0 6px; }
+      .rung { flex: 1 1 120px; border: 1px solid var(--line); background: var(--surface-2); padding: 10px 12px; position: relative; }
+      .rung + .rung { border-left: 0; }
+      .rung .p { font-family: "IBM Plex Mono", monospace; font-weight: 600; font-size: 16px; margin: 0; }
+      .rung .t { font-size: 12px; color: var(--muted); margin: 2px 0 0; line-height: 1.4; }
+      .rung.now .p { color: var(--ink); }
+      .rung.warn .p { color: var(--mix); }
+      .rung.bad .p { color: var(--neg); }
+      .rung.target { background: var(--neg-soft); border-color: var(--neg); }
+      .rung.target .p { color: var(--neg); font-size: 18px; }
+      @media (max-width: 700px) { .rung { flex: 1 1 45%; } .rung + .rung { border-left: 1px solid var(--line); } }
+      .chain { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 4px 0 6px; }
+      .chain .step { background: var(--ink); color: var(--bg); font-size: 13px; font-weight: 700; padding: 7px 12px; border-radius: 999px; white-space: nowrap; }
+      .chain .step.hot { background: var(--neg); color: #fff; }
+      .chain .arr { color: var(--muted); font-weight: 700; }
+      .crash-gate { border: 1.5px dashed var(--line-strong); border-radius: 10px; padding: 14px 16px; margin-top: 14px; background: var(--surface-2); }
+      .crash-gate p { margin: 0 0 6px; font-size: 14.5px; color: var(--ink-2); }
+      .crash-gate p:last-child { margin-bottom: 0; }
+      .crash-gate b { color: var(--ink); }
+      .crash-fine { font-size: 12.5px; color: var(--muted); margin: 12px 0 0; }
+
+      /* ---------- Watchlist ---------- */
+      .watch { padding: 8px 22px 14px; counter-reset: w; }
+      .watch li { list-style: none; padding: 12px 0 12px 46px; position: relative; border-top: 1px solid var(--line); color: var(--ink-2); font-size: 15px; }
+      .watch li:first-child { border-top: 0; }
+      .watch li::before {
+        counter-increment: w; content: counter(w);
+        position: absolute; left: 0; top: 10px; width: 30px; height: 30px; border-radius: 50%;
+        background: var(--amber-soft); color: var(--amber); font-weight: 800; font-size: 14px;
+        display: grid; place-items: center;
+      }
+      .watch li b { color: var(--ink); }
+      ul.watch { margin: 0; }
+
+      /* ---------- Balance bar ---------- */
+      .balance { padding: 18px 22px; }
+      .balance .bar { display: flex; height: 16px; border-radius: 8px; overflow: hidden; margin: 10px 0 8px; }
+      .balance .bar i { display: block; height: 100%; }
+      .balance .bar .b-neg { background: var(--neg); }
+      .balance .bar .b-mix { background: var(--mix); }
+      .balance .bar .b-pos { background: var(--pos); }
+      .balance p { margin: 0; color: var(--ink-2); font-size: 15px; }
+      .balance .cap { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 12.5px; color: var(--muted); }
+
+      footer.page { margin-top: 40px; border-top: 1px solid var(--line); padding-top: 18px; color: var(--muted); font-size: 13.5px; }
+      footer.page h2 { font-size: 15px; color: var(--ink); margin: 0 0 8px; }
+      footer.page ul { margin: 0 0 12px; padding-left: 18px; }
+      footer.page li { margin-bottom: 4px; overflow-wrap: anywhere; }
+      footer.page p { max-width: 90ch; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        * { transition: none !important; }
+      }
+      .site-nav{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 18px}
+      .site-nav a{padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink-2);text-decoration:none;font-weight:600;font-size:14px;line-height:1.2}
+      .site-nav a:hover{border-color:var(--line-strong);color:var(--ink)}
+      .site-nav a.active{background:var(--amber-soft);border-color:var(--amber);color:var(--amber)}
+    </style>
+  </head>
+<body>
+<div class="wrap">
+  <nav class="site-nav" aria-label="Các trang">
+    <a href="index.html">BTC</a>
+    <a href="DOGE.html" class="active" aria-current="page">DOGE</a>
+    <a href="GOLD.html">GOLD</a>
+  </nav>
+<header class="page">
+<p class="kicker">Cập nhật 30/11/2026 · giờ Los Angeles</p>
+<h1>Mọi lực đang kéo DOGE — qua một khung đọc vĩ mô</h1>
+<p class="lede">DOGE ở trung tâm. Xung quanh là <strong>9 kênh tác động</strong>: 5 kênh vĩ mô/thị trường chung (Fed &amp; thanh khoản USD, BTC &amp; beta chu kỳ, đòn bẩy phái sinh, pháp lý &amp; cấu trúc thị trường, dầu &amp; sốc phi kinh tế) và 4 kênh riêng của Dogecoin (Elon Musk/X Money, ETF spot, động lượng meme, lạm phát cung). Khung vĩ mô được đọc theo cùng một logic với map BTC: Fed, USD, dầu, niềm tin thể chế và cạnh tranh vốn quyết định “thời tiết thanh khoản”. Tại 30/11/2026, <strong>kịch bản A — “lãi cao lâu hơn” — vẫn thắng thế</strong>, và DOGE chịu ép mạnh hơn BTC vì nó là tài sản đầu cơ thuần hơn: không dòng tiền, không trần cung, phụ thuộc lớn vào sự chú ý của bán lẻ.</p>
+<p class="snapshot-note">Ảnh chụp trạng thái tại <strong>30/11/2026</strong>. Giá DOGE/BTC là giá đóng cửa ngày trên Binance (ngày UTC); số ETF theo SoSoValue và hồ sơ các quỹ; số phái sinh theo tổng hợp thị trường ngày 30/11. Số nào chưa đối chiếu được với nguồn gốc được ghi rõ <strong>“chưa xác minh”</strong> ngay tại chỗ. Đây là bản đồ phân tích, <strong>không phải khuyến nghị mua/bán</strong>.</p>
+</header>
+
+<div class="stats" role="list" aria-label="Số liệu chính tại 30/11/2026">
+<div class="stat" role="listitem"><p class="lab">DOGE · đóng cửa 30/11</p><p class="val mono">0,0593 <span style="font-size:13px">USD</span></p><p class="sub">Binance (UTC) · tháng 11: −21,5% · đáy tháng 0,0508 (21/11) · thấp hơn đỉnh 0,7316 USD (5/2021) khoảng 92%</p></div>
+<div class="stat" role="listitem"><p class="lab">Vốn hóa DOGE</p><p class="val mono">~9,3 <span style="font-size:13px">tỷ USD</span></p><p class="sub">Giá đóng cửa × cung lưu hành ~156,8 tỷ DOGE · thứ hạng ~13 toàn thị trường</p></div>
+<div class="stat" role="listitem"><p class="lab">BTC · mốc regime</p><p class="val mono">58.930 <span style="font-size:13px">USD</span></p><p class="sub">Tương quan 90 ngày DOGE–BTC = 0,85 · beta = 1,39 (tự tính từ giá đóng cửa Binance) — BTC yếu thì DOGE bị khuếch đại</p></div>
+<div class="stat" role="listitem"><p class="lab">Lãi suất Fed</p><p class="val hot mono">3,75–4,00%</p><p class="sub">Thị trường định giá khoảng 97–99% khả năng tăng 0,25% tại FOMC 9/12 sau loạt số liệu 25/11</p></div>
+<div class="stat" role="listitem"><p class="lab">ETF DOGE tại Mỹ</p><p class="val mono">9,07 <span style="font-size:13px">triệu USD</span></p><p class="sub">Chỉ gồm GDOG + TDOG (SoSoValue, 27/11) · cộng thêm DOJE ≈ 17 triệu USD · BWOW đã đóng cửa tháng 10/2026 — xem Kênh 5</p></div>
+<div class="stat" role="listitem"><p class="lab">Phái sinh DOGE</p><p class="val mono">~760 <span style="font-size:13px">triệu USD OI</span></p><p class="sub">Thanh lý 24 giờ ~2,65 triệu USD · Fear &amp; Greed = 19 (Extreme Fear) ngày 30/11</p></div>
+</div>
+
+<section class="block" aria-labelledby="map-h">
+<h2 class="sec" id="map-h"><span class="tag">Bản đồ</span> DOGE ở trung tâm, 9 kênh tác động xung quanh</h2>
+<p class="sec-sub">Mỗi nút là một kênh tác động lên DOGE tại <strong>30/11/2026</strong>: đỏ = đè nặng, vàng = hai chiều/trung tính. Chưa có kênh nào đủ mạnh để xếp vào phía nâng đỡ bền vững. Nhấp vào một nút để xuống thẻ chi tiết của kênh đó.</p>
+<div class="card map-frame">
+<svg viewBox="0 0 1244 1010" role="group" aria-label="Bản đồ 9 kênh tác động vào Dogecoin" style="font-family:'Be Vietnam Pro',system-ui,sans-serif">
+<g stroke-width="3" opacity="0.5"><line x1="622" y1="505" x2="622" y2="145" stroke="var(--neg)" /><line x1="622" y1="505" x2="873" y2="229" stroke="var(--neg)" /><line x1="622" y1="505" x2="1006" y2="442" stroke="var(--neg)" /><line x1="622" y1="505" x2="960" y2="685" stroke="var(--mix)" /><line x1="622" y1="505" x2="755" y2="843" stroke="var(--neg)" /><line x1="622" y1="505" x2="489" y2="843" stroke="var(--mix)" /><line x1="622" y1="505" x2="284" y2="685" stroke="var(--neg)" /><line x1="622" y1="505" x2="238" y2="442" stroke="var(--mix)" /><line x1="622" y1="505" x2="371" y2="229" stroke="var(--mix)" /></g>
+<a href="#k1"><g><rect x="490" y="103" width="264" height="84" rx="14" fill="var(--surface)" stroke="var(--neg)" stroke-width="2.5" /><text x="622" y="139" text-anchor="middle" font-size="16" font-weight="700" fill="var(--ink)">Fed &amp; thanh khoản USD</text><text x="622" y="167" text-anchor="middle" font-size="12.5" fill="var(--neg)">▼ Đè nặng · kênh chủ đạo</text></g></a><a href="#k2"><g><rect x="741" y="187" width="264" height="84" rx="14" fill="var(--surface)" stroke="var(--neg)" stroke-width="2.5" /><text x="873" y="223" text-anchor="middle" font-size="16" font-weight="700" fill="var(--ink)">BTC &amp; beta crypto</text><text x="873" y="251" text-anchor="middle" font-size="12.5" fill="var(--neg)">▼ Đè nặng · beta 1,39</text></g></a><a href="#k3"><g><rect x="874" y="400" width="264" height="84" rx="14" fill="var(--surface)" stroke="var(--neg)" stroke-width="2.5" /><text x="1006" y="436" text-anchor="middle" font-size="16" font-weight="700" fill="var(--ink)">Đòn bẩy &amp; thanh lý</text><text x="1006" y="464" text-anchor="middle" font-size="12.5" fill="var(--neg)">▼ Đè nặng · dễ dây chuyền</text></g></a><a href="#k4"><g><rect x="828" y="643" width="264" height="84" rx="14" fill="var(--surface)" stroke="var(--mix)" stroke-width="2.5" /><text x="960" y="679" text-anchor="middle" font-size="16" font-weight="700" fill="var(--ink)">Elon Musk / X Money</text><text x="960" y="707" text-anchor="middle" font-size="12.5" fill="var(--mix)">◆ Hai chiều · catalyst chưa tới</text></g></a><a href="#k5"><g><rect x="623" y="801" width="264" height="84" rx="14" fill="var(--surface)" stroke="var(--neg)" stroke-width="2.5" /><text x="755" y="837" text-anchor="middle" font-size="16" font-weight="700" fill="var(--ink)">ETF spot &amp; tổ chức</text><text x="755" y="865" text-anchor="middle" font-size="12.5" fill="var(--neg)">▼ Đè nặng · có vỏ, thiếu dòng tiền</text></g></a><a href="#k6"><g><rect x="357" y="801" width="264" height="84" rx="14" fill="var(--surface)" stroke="var(--mix)" stroke-width="2.5" /><text x="489" y="837" text-anchor="middle" font-size="16" font-weight="700" fill="var(--ink)">Meme &amp; bán lẻ</text><text x="489" y="865" text-anchor="middle" font-size="12.5" fill="var(--mix)">◆ Hai chiều · đang nguội</text></g></a><a href="#k7"><g><rect x="152" y="643" width="264" height="84" rx="14" fill="var(--surface)" stroke="var(--neg)" stroke-width="2.5" /><text x="284" y="679" text-anchor="middle" font-size="16" font-weight="700" fill="var(--ink)">Lạm phát cung</text><text x="284" y="707" text-anchor="middle" font-size="12.5" fill="var(--neg)">▼ Đè nặng · cấu trúc</text></g></a><a href="#k8"><g><rect x="106" y="400" width="264" height="84" rx="14" fill="var(--surface)" stroke="var(--mix)" stroke-width="2.5" /><text x="238" y="436" text-anchor="middle" font-size="16" font-weight="700" fill="var(--ink)">Pháp lý &amp; thị trường</text><text x="238" y="464" text-anchor="middle" font-size="12.5" fill="var(--mix)">◆ Hai chiều · khung rõ hơn, cầu chưa rõ</text></g></a><a href="#k9"><g><rect x="239" y="187" width="264" height="84" rx="14" fill="var(--surface)" stroke="var(--mix)" stroke-width="2.5" /><text x="371" y="223" text-anchor="middle" font-size="16" font-weight="700" fill="var(--ink)">Dầu &amp; sốc phi kinh tế</text><text x="371" y="251" text-anchor="middle" font-size="12.5" fill="var(--mix)">◆ Hai chiều · dầu dưới 100</text></g></a>
+<circle cx="622" cy="505" r="96" fill="var(--amber-fill)" />
+<circle cx="622" cy="505" r="96" fill="none" stroke="var(--amber)" stroke-width="3" />
+<text x="622" y="500" text-anchor="middle" font-size="42" font-weight="800" fill="#16191d">DOGE</text>
+<text x="622" y="528" text-anchor="middle" font-size="15" font-weight="600" fill="#16191d">Dogecoin</text>
+<text x="622" y="552" text-anchor="middle" font-size="12" fill="#16191d" opacity="0.75">0,0593 USD · 30/11/2026</text>
+</svg>
+<p class="map-hint">Nhấp vào từng nút để xuống thẻ chi tiết: cơ chế, dấu hiệu theo dõi và điểm neo số liệu.</p>
+<div class="legend" aria-hidden="true"><span><i class="sw" style="border-color:var(--pos)"></i> Lực ròng nâng đỡ</span><span><i class="sw" style="border-color:var(--neg)"></i> Lực ròng đè nặng</span><span><i class="sw" style="border-color:var(--mix)"></i> Hai chiều / trung tính</span><span><i class="sw dash" style="border-color:var(--unk)"></i> Chưa xác định</span></div>
+</div>
+</section>
+
+<section class="block" aria-labelledby="bal-h">
+<h2 class="sec" id="bal-h"><span class="tag">Cán cân</span> Lực nào đang thắng thế?</h2>
+<div class="card balance">
+<p><strong>Phe đè nặng thắng rõ hơn ở DOGE so với BTC.</strong> Kênh chủ đạo vẫn là Fed &amp; thanh khoản USD: PCE lõi tháng 10 ở 3,3% và GDP quý 3 sửa lên 4,3% (công bố 25/11) khiến thị trường gần như khóa khả năng Fed tăng lãi ngày 9/12. Với BTC, đó là lực ép chu kỳ; với DOGE, lực ép nhân lên vì DOGE có beta 1,39 với BTC, phụ thuộc bán lẻ và không có dòng tiền tổ chức đủ lớn để đỡ giá. ETF DOGE đã tồn tại nhưng tài sản ròng rất nhỏ (9,07 triệu USD cho hai quỹ spot GDOG+TDOG theo SoSoValue; cộng cả DOJE cũng chỉ khoảng 17 triệu USD) và một quỹ — BWOW của Bitwise — đã phải đóng cửa tháng 10/2026 vì thiếu cầu. X Money ra mắt không có crypto, và các bài đăng gần đây của Musk không kèm chi tiết sản phẩm. Điểm dịu duy nhất là dầu: OPEC+ ngày 29/11 giữ nguyên như kỳ vọng và Brent vẫn dưới 100 USD, nên kênh dầu chưa khóa thêm kịch bản thắt chặt.</p>
+<div class="bar" role="img" aria-label="Cán cân 9 kênh tác động: 5 kênh đè nặng, 4 kênh hai chiều, 0 kênh nâng đỡ"><i class="b-neg" style="width:55.6%"></i><i class="b-mix" style="width:44.4%"></i></div>
+<div class="cap"><span>Đè nặng: 5 kênh</span><span>Hai chiều: 4 kênh</span><span>Nâng đỡ: 0 kênh</span><span>+ 6 công tắc đảo chiều chưa bật</span></div>
+</div>
+</section>
+
+<section class="block" aria-labelledby="chart-h">
+<h2 class="sec" id="chart-h"><span class="tag">Bối cảnh giá</span> Giá DOGE 2021–2026: đang ở đâu trong chu kỳ?</h2>
+<p class="sec-sub">Đường giá là <strong>giá đóng cửa cuối tháng</strong> trên Binance (thang log), từ tháng 1/2021 tới tháng 11/2026. Hai điểm đánh dấu là giá cao nhất trong tháng, không phải giá đóng cửa.</p>
+<div class="card chart-frame">
+<svg viewBox="0 0 1160 430" role="img" aria-label="Biểu đồ giá đóng cửa tháng của DOGE từ 2021 tới tháng 11/2026, thang logarit">
+<path class="price-area" d="M64.0,366.8 L79.4,337.5 L94.8,325.3 L110.2,121.7 L125.6,125.7 L141.0,153.2 L156.4,175.5 L171.8,143.1 L187.2,177.4 L202.6,142.4 L218.0,171.8 L233.4,197.5 L248.8,218.0 L264.2,224.5 L279.6,220.7 L295.0,229.7 L310.4,273.4 L325.8,301.9 L341.2,299.2 L356.6,310.7 L372.0,310.1 L387.4,230.2 L402.8,249.3 L418.2,295.7 L433.6,260.9 L449.0,280.1 L464.4,285.6 L479.8,281.9 L495.2,293.5 L510.6,301.8 L526.0,284.3 L541.4,306.4 L556.8,309.4 L572.2,298.8 L587.6,276.6 L603.0,268.8 L618.4,283.0 L633.8,238.8 L649.2,169.1 L664.6,224.6 L680.0,205.1 L695.4,232.3 L710.8,234.6 L726.2,255.1 L741.6,241.8 L757.0,203.3 L772.4,97.0 L787.8,129.0 L803.2,124.5 L818.6,178.7 L834.0,199.9 L849.4,196.3 L864.8,183.9 L880.2,200.9 L895.6,174.4 L911.0,172.3 L926.4,162.8 L941.8,187.5 L957.2,214.6 L972.6,238.7 L988.0,251.9 L1003.4,263.3 L1018.8,265.4 L1034.2,249.5 L1049.6,256.1 L1065.0,292.8 L1080.4,296.7 L1095.8,277.4 L1111.2,262.7 L1126.6,287.5 L1142.0,314.4 L1142.0,390.0 L64.0,390.0 Z"/>
+<line class="grid-line" x1="64" y1="333.4" x2="1142" y2="333.4"/><text class="axis-lab" x="56" y="337.4" text-anchor="end">0.05</text>
+<line class="grid-line" x1="64" y1="256.5" x2="1142" y2="256.5"/><text class="axis-lab" x="56" y="260.5" text-anchor="end">0.10</text>
+<line class="grid-line" x1="64" y1="179.7" x2="1142" y2="179.7"/><text class="axis-lab" x="56" y="183.7" text-anchor="end">0.20</text>
+<line class="grid-line" x1="64" y1="102.8" x2="1142" y2="102.8"/><text class="axis-lab" x="56" y="106.8" text-anchor="end">0.40</text>
+<text class="axis-lab" x="64.0" y="416" text-anchor="middle">2021</text>
+<line class="grid-line" x1="64.0" y1="26" x2="64.0" y2="390"/>
+<text class="axis-lab" x="248.8" y="416" text-anchor="middle">2022</text>
+<line class="grid-line" x1="248.8" y1="26" x2="248.8" y2="390"/>
+<text class="axis-lab" x="433.6" y="416" text-anchor="middle">2023</text>
+<line class="grid-line" x1="433.6" y1="26" x2="433.6" y2="390"/>
+<text class="axis-lab" x="618.4" y="416" text-anchor="middle">2024</text>
+<line class="grid-line" x1="618.4" y1="26" x2="618.4" y2="390"/>
+<text class="axis-lab" x="803.2" y="416" text-anchor="middle">2025</text>
+<line class="grid-line" x1="803.2" y1="26" x2="803.2" y2="390"/>
+<text class="axis-lab" x="988.0" y="416" text-anchor="middle">2026</text>
+<line class="grid-line" x1="988.0" y1="26" x2="988.0" y2="390"/>
+<path class="price-line" d="M64.0,366.8 L79.4,337.5 L94.8,325.3 L110.2,121.7 L125.6,125.7 L141.0,153.2 L156.4,175.5 L171.8,143.1 L187.2,177.4 L202.6,142.4 L218.0,171.8 L233.4,197.5 L248.8,218.0 L264.2,224.5 L279.6,220.7 L295.0,229.7 L310.4,273.4 L325.8,301.9 L341.2,299.2 L356.6,310.7 L372.0,310.1 L387.4,230.2 L402.8,249.3 L418.2,295.7 L433.6,260.9 L449.0,280.1 L464.4,285.6 L479.8,281.9 L495.2,293.5 L510.6,301.8 L526.0,284.3 L541.4,306.4 L556.8,309.4 L572.2,298.8 L587.6,276.6 L603.0,268.8 L618.4,283.0 L633.8,238.8 L649.2,169.1 L664.6,224.6 L680.0,205.1 L695.4,232.3 L710.8,234.6 L726.2,255.1 L741.6,241.8 L757.0,203.3 L772.4,97.0 L787.8,129.0 L803.2,124.5 L818.6,178.7 L834.0,199.9 L849.4,196.3 L864.8,183.9 L880.2,200.9 L895.6,174.4 L911.0,172.3 L926.4,162.8 L941.8,187.5 L957.2,214.6 L972.6,238.7 L988.0,251.9 L1003.4,263.3 L1018.8,265.4 L1034.2,249.5 L1049.6,256.1 L1065.0,292.8 L1080.4,296.7 L1095.8,277.4 L1111.2,262.7 L1126.6,287.5 L1142.0,314.4"/>
+<circle cx="125.6" cy="35.9" r="4.5" fill="var(--amber-fill)"/><text class="anno" x="135.6" y="39.9">Đỉnh 5/2021 · 0,7316</text>
+<circle cx="787.8" cy="81.6" r="4" fill="var(--amber-fill)"/><text class="anno" x="779.8" y="71.6" text-anchor="end">Đỉnh sóng 11–12/2024 · 0,4843</text>
+<circle cx="1142.0" cy="314.4" r="4.5" fill="var(--neg)"/><text class="anno" x="1136.0" y="336.4" text-anchor="end">30/11/2026 · 0,0593 (đáy tháng 0,0508)</text>
+</svg>
+<p class="chart-note">Nguồn: nến tháng DOGE/USDT trên Binance, lấy tại thời điểm dựng map (30/11/2026 giờ Los Angeles). Đỉnh 0,7316 USD là mốc ATH theo CoinGecko; giá cao nhất trong tháng 5/2021 trên Binance là 0,7400 USD. DOGE hiện thấp hơn đỉnh khoảng 92% — tức phần lớn “kịch bản cực đoan” tính từ đỉnh 2021 đã xảy ra rồi; mục kịch bản −70% ở dưới tính từ giá hiện tại.</p>
+</div>
+</section>
+
+<section class="block" aria-labelledby="ctx-h">
+<h2 class="sec" id="ctx-h"><span class="tag">Bối cảnh</span> DOGE trong chu kỳ 2026: hạ tầng tăng, giá không đi theo</h2>
+<p class="sec-sub">Điểm khác biệt lớn nhất của DOGE so với BTC là hạ tầng tổ chức đã xuất hiện nhưng cầu thật chưa xuất hiện tương ứng. Vì vậy bản đồ này tách riêng “có sản phẩm” khỏi “có dòng tiền”.</p>
+<div class="card timeline">
+<div class="trow"><span class="d">5/2021</span><span class="e">DOGE lập đỉnh khoảng <b>0,7316 USD</b> trong sóng bán lẻ/meme và hiệu ứng Musk. Đây vẫn là mốc tâm lý dài hạn của chu kỳ meme.</span><span class="st">Đỉnh chu kỳ</span></div>
+<div class="trow"><span class="d">11–12/2024</span><span class="e">Sóng hậu bầu cử Mỹ: DOGE chạm <b>0,4843 USD</b> (giá cao nhất tháng 12/2024 trên Binance) — đỉnh cao nhất kể từ 2021, gắn với kỳ vọng về Bộ Hiệu quả Chính phủ (D.O.G.E.) và chu kỳ nới lỏng.</span><span class="st">Đỉnh sóng gần nhất</span></div>
+<div class="trow"><span class="d">18/9/2025</span><span class="e">REX-Osprey ra mắt <b>DOJE</b> — ETF DOGE đầu tiên tại Mỹ (quỹ theo Đạo luật 1940, phí 1,50%). Sau đó GDOG (Grayscale) giao dịch từ 24/11/2025 và TDOG (21Shares) từ 22/1/2026.</span><span class="st">Hạ tầng</span></div>
+<div class="trow"><span class="d">7/2026</span><span class="e">X Money ra mắt mà <b>không có tính năng crypto</b> — catalyst thanh toán được kỳ vọng nhất của DOGE chưa thành hiện thực.</span><span class="st">Catalyst hụt</span></div>
+<div class="trow"><span class="d">10/2026</span><span class="e">Bitwise <b>thanh lý BWOW</b>: công bố đóng quỹ 10/9/2026, ngừng giao dịch 14/10, trả tiền mặt cho cổ đông 22/10. Tài sản ròng lúc đóng chỉ khoảng 0,69 triệu USD — ETF DOGE đầu tiên tại Mỹ phải đóng vì thiếu cầu.</span><span class="st hot">Đã xảy ra</span></div>
+<div class="trow"><span class="d">11/2026</span><span class="e">DOGE giảm <b>21,5% trong tháng 11</b> (Binance), chạm đáy 0,0508 USD ngày 21/11 — thấp nhất kể từ tháng 6/2022. Hai quỹ spot GDOG+TDOG chỉ còn 9,07 triệu USD tài sản ròng và dòng tiền gần như đứng yên từ giữa tháng 10.</span><span class="st">Đang chạy</span></div>
+<div class="trow"><span class="d">29/11/2026</span><span class="e">OPEC+ giữ nguyên mục tiêu hiện tại qua quý 1/2027; Brent vẫn dưới 100 USD nên kênh dầu chưa ép thêm kịch bản thắt chặt. <span style="color:var(--muted)">(Theo file tham khảo 30/11 — chưa đối chiếu độc lập.)</span></span><span class="st">Trung tính</span></div>
+<div class="trow"><span class="d">30/11/2026</span><span class="e">DOGE đóng cửa <b>0,0593 USD</b>, vốn hóa khoảng <b>9,3 tỷ USD</b>; BTC ở 58.930 USD; Fed vẫn ở 3,75–4,00% và thị trường chờ FOMC 9/12.</span><span class="st">Hiện tại</span></div>
+</div>
+</section>
+
+<section class="block" aria-labelledby="idx-h">
+<h2 class="sec" id="idx-h"><span class="tag">Mục lục</span> 9 kênh tác động trên bản đồ</h2>
+<p class="sec-sub">Danh sách đầy đủ — nhấp vào một dòng để xuống thẻ chi tiết. Ký hiệu: ▼ đè nặng · ◆ hai chiều / trung tính.</p>
+<div class="index-grid"><div class="card igroup"><h3><span>1 · Fed &amp; thanh khoản USD</span><span class="net" style="color:var(--neg)">▼ Đè nặng</span></h3><a class="irow" href="#k1"><span>Kịch bản A “lãi cao lâu hơn” ép DOGE mạnh hơn BTC vì DOGE không có dòng tiền và sống bằng khẩu vị rủi ro.</span></a></div>
+<div class="card igroup"><h3><span>2 · BTC &amp; beta chu kỳ crypto</span><span class="net" style="color:var(--neg)">▼ Đè nặng</span></h3><a class="irow" href="#k2"><span>DOGE đi cùng BTC với tương quan 0,85 và beta 1,39; BTC yếu thì DOGE khó tự đứng vững.</span></a></div>
+<div class="card igroup"><h3><span>3 · Đòn bẩy phái sinh &amp; thanh lý</span><span class="net" style="color:var(--neg)">▼ Đè nặng</span></h3><a class="irow" href="#k3"><span>OI ~760 triệu USD trong lúc tâm lý Extreme Fear: các nhịp hồi dễ bị bán, còn cú giảm dễ thành thanh lý dây chuyền.</span></a></div>
+<div class="card igroup"><h3><span>4 · Elon Musk / X Money</span><span class="net" style="color:var(--mix)">◆ Hai chiều</span></h3><a class="irow" href="#k4"><span>Musk vẫn là biến riêng mạnh nhất của DOGE, nhưng X Money ra mắt không có crypto và các bài đăng gần đây thiếu chi tiết sản phẩm.</span></a></div>
+<div class="card igroup"><h3><span>5 · ETF spot &amp; dòng tiền tổ chức</span><span class="net" style="color:var(--neg)">▼ Đè nặng</span></h3><a class="irow" href="#k5"><span>ETF DOGE đã tồn tại nhưng tổng tài sản chỉ khoảng 17 triệu USD tính cả DOJE; BWOW đã đóng cửa — hạ tầng chưa biến thành lực mua.</span></a></div>
+<div class="card igroup"><h3><span>6 · Động lượng meme &amp; bán lẻ</span><span class="net" style="color:var(--mix)">◆ Hai chiều</span></h3><a class="irow" href="#k6"><span>Meme có thể đảo chiều rất nhanh, nhưng hiện tại sự chú ý đang nguội và giá vẫn thấp hơn đỉnh 2021 khoảng 92%.</span></a></div>
+<div class="card igroup"><h3><span>7 · Lạm phát cung, không trần</span><span class="net" style="color:var(--neg)">▼ Đè nặng</span></h3><a class="irow" href="#k7"><span>DOGE phát hành thêm khoảng 5,26 tỷ coin mỗi năm (~3,3% nguồn cung) và không có trần; giá cần cầu mới liên tục chỉ để đứng yên.</span></a></div>
+<div class="card igroup"><h3><span>8 · Pháp lý &amp; cấu trúc thị trường</span><span class="net" style="color:var(--mix)">◆ Hai chiều</span></h3><a class="irow" href="#k8"><span>Phân loại hàng hóa và ETF làm giảm rủi ro pháp lý đuôi, nhưng CLARITY còn kẹt và các vấn đề thương hiệu/listing làm narrative tổ chức yếu đi.</span></a></div>
+<div class="card igroup"><h3><span>9 · Dầu, sốc phi kinh tế &amp; niềm tin thể chế</span><span class="net" style="color:var(--mix)">◆ Hai chiều</span></h3><a class="irow" href="#k9"><span>OPEC+ giữ nguyên như kỳ vọng và Brent dưới 100 nên kênh dầu chưa ép thêm; sốc thể chế vẫn là đuôi risk-off.</span></a></div></div>
+</section>
+
+<section class="block" aria-labelledby="det-h">
+<h2 class="sec" id="det-h"><span class="tag">Chi tiết</span> Từng kênh: cơ chế, dấu hiệu theo dõi, điểm neo</h2>
+<p class="sec-sub">Các kênh vĩ mô dùng cùng khung đọc với map BTC; các kênh riêng của DOGE dựa trên dữ liệu thị trường, ETF, phái sinh và diễn biến X/Musk tại cuối tháng 11/2026. Mỗi thẻ ghi rõ số nào đã đối chiếu với nguồn gốc, số nào chưa.</p>
+
+<article class="card detail" id="k1"><div class="d-head"><h3>Kênh 1 · Fed &amp; thanh khoản USD</h3></div><div class="d-head"><span class="badge neg">▼ Đè nặng</span><span class="badge">Kênh chủ đạo</span></div><p class="desc"><b>Cơ chế:</b> Chu kỳ Fed–USD là “chu kỳ chủ” của tài sản rủi ro: Fed tăng lãi hoặc giữ lãi cao làm USD và lợi suất an toàn hấp dẫn hơn, vốn rút khỏi tài sản đầu cơ. DOGE nằm ở đầu cực của phổ đầu cơ: không dòng tiền, không lợi suất, giá trị chủ yếu đến từ thanh khoản và sự chú ý. Vì vậy cùng một cú thắt thanh khoản, DOGE thường bị ép mạnh hơn BTC.</p><p class="desc"><b>Dấu hiệu theo dõi:</b> FOMC 9/12 và dot plot 2027; PCE/CPI lõi; thất nghiệp chạm 4,5–5%; lạm phát về 2–2,5%; DXY và lợi suất 10 năm.</p><p class="src"><b>Nguồn/điểm neo:</b> Lãi suất hiện hành 3,75–4,00%; thị trường định giá khoảng 97–99% khả năng tăng 0,25% ngày 9/12. Số liệu công bố 25/11 theo khung map BTC: PCE lõi tháng 10 ở 3,3%, GDP quý 3 sửa lên 4,3%.</p></article>
+
+<article class="card detail" id="k2"><div class="d-head"><h3>Kênh 2 · BTC &amp; beta chu kỳ crypto</h3></div><div class="d-head"><span class="badge neg">▼ Đè nặng</span><span class="badge">Kênh dẫn truyền chính</span></div><p class="desc"><b>Cơ chế:</b> DOGE không có chu kỳ riêng đủ mạnh để tách khỏi BTC trong pha tiền đắt. DOGE đi cùng chiều BTC với biên độ lớn hơn: BTC giảm thường kéo DOGE giảm sâu hơn, còn BTC hồi cũng giúp DOGE bật nhanh hơn. Tại 30/11, BTC ở 58.930 USD và DOGE giảm 21,5% trong tháng 11 (BTC giảm khoảng 21% cùng kỳ theo CoinMarketCap), cho thấy kênh BTC đang là lực kéo xuống chứ không phải bệ đỡ.</p><p class="desc"><b>Dấu hiệu theo dõi:</b> BTC giữ/mất các vùng thanh khoản lớn; DOGE/BTC có ngừng tạo đáy thấp hơn không; dòng tiền ETF BTC; tổng vốn hóa crypto và tỷ trọng stablecoin. Thêm một dấu hiệu bán: dữ liệu Santiment cho thấy các ví nắm 100.000–100 triệu DOGE đã bán khoảng 750 triệu DOGE kể từ 3/11.</p><p class="src"><b>Nguồn/điểm neo:</b> <span class="vtag ok">Đã xác minh bằng tính toán trực tiếp:</span> tương quan lợi suất ngày 90 phiên tới cuối tháng 11/2026 giữa DOGE và BTC trên Binance = <b>0,85</b>, beta = <b>1,39</b> — khớp con số trong file tham khảo. Giá đóng cửa 30/11: DOGE 0,0593 USD, BTC 58.930 USD.</p></article>
+
+<article class="card detail" id="k3"><div class="d-head"><h3>Kênh 3 · Đòn bẩy phái sinh &amp; thanh lý</h3></div><div class="d-head"><span class="badge neg">▼ Đè nặng</span><span class="badge">Khuếch đại biến động</span></div><p class="desc"><b>Cơ chế:</b> DOGE có thanh khoản phái sinh đủ lớn để khuếch đại biến động nhưng không sâu như BTC. Khi vị thế long vẫn còn trong lúc giá yếu và chưa có chất xúc tác, chỉ cần BTC trượt thêm, thanh lý long có thể kéo DOGE xuống nhanh hơn mức mà tin tức biện minh. Đây là cơ chế “thanh lý dây chuyền” trong khung vĩ mô, áp dụng mạnh hơn cho coin meme. Điểm cần chú ý cuối tháng 11: OI vẫn quanh 760 triệu USD — chưa bị rửa sạch — trong khi tâm lý đã ở Extreme Fear.</p><p class="desc"><b>Dấu hiệu theo dõi:</b> Open interest; funding rate 8 giờ; thanh lý 24 giờ và tỷ trọng phía long; Fear &amp; Greed; độ lệch DOGE/BTC trong các phiên BTC biến động mạnh.</p><p class="src"><b>Nguồn/điểm neo:</b> Tổng hợp thị trường 30/11/2026: OI futures khoảng <b>759,63 triệu USD</b>, thanh lý 24 giờ khoảng <b>2,65 triệu USD</b> (54,5% là long), Fear &amp; Greed = <b>19</b> (Extreme Fear). Funding khoảng 0,0042%/8 giờ theo file tham khảo — <span class="vtag no">chưa đối chiếu được trực tiếp trên sàn</span> tại thời điểm dựng map, chỉ dùng như số tham khảo.</p></article>
+
+<article class="card detail" id="k4"><div class="d-head"><h3>Kênh 4 · Elon Musk / X Money</h3></div><div class="d-head"><span class="badge mix">◆ Hai chiều</span><span class="badge">Catalyst riêng của DOGE</span></div><p class="desc"><b>Cơ chế:</b> Không coin lớn nào nhạy với một cá nhân như DOGE nhạy với Elon Musk. Tuy nhiên catalyst được kỳ vọng nhất — DOGE trở thành lớp thanh toán/tip trong X Money — chưa xảy ra: X Money đã ra mắt (7/2026) mà không có tính năng crypto. Các bài đăng/phản hồi ngắn của Musk cuối tháng 11 (22 và 25/11) không kèm chi tiết sản phẩm hay giá, nên kênh này hiện là “quyền chọn narrative” chứ chưa phải dòng cầu thật.</p><p class="desc"><b>Dấu hiệu theo dõi:</b> X Money có tích hợp crypto/DOGE chính thức không; Musk đăng nội dung có chi tiết sản phẩm hay chỉ meme; Tesla/X có mở rộng thanh toán DOGE không; khối lượng giao dịch sau mỗi bài đăng.</p><p class="src"><b>Nguồn/điểm neo:</b> Tin thị trường tháng 11/2026: X Money ra mắt không có crypto; hoạt động X của Musk ngày 28/11 xoay quanh SpaceX/Google, không nhắc Dogecoin.</p></article>
+
+<article class="card detail" id="k5"><div class="d-head"><h3>Kênh 5 · ETF spot &amp; dòng tiền tổ chức</h3></div><div class="d-head"><span class="badge neg">▼ Đè nặng</span><span class="badge">Hạ tầng chưa thành cầu</span></div><p class="desc"><b>Cơ chế:</b> ETF spot mở đường cho vốn tổ chức, nhưng với DOGE, cánh cửa đã mở mà dòng tiền chưa đi qua. Trong khung thanh khoản, điều quan trọng không phải “đã có ETF” mà là thị trường đang nói gì: tổ chức chưa coi DOGE là kênh phân bổ đáng kể trong pha lãi cao — và một quỹ đã phải đóng cửa vì không đủ tài sản để vận hành.</p><p class="desc"><b>Cách tính con số 9,07 triệu USD (điểm dễ đọc nhầm):</b> bảng ETF spot của SoSoValue chỉ gồm <b>hai quỹ GDOG và TDOG</b>. Quỹ DOJE của REX-Osprey là quỹ theo Đạo luật 1940 (nắm DOGE qua công ty con Cayman), không nằm trong bảng spot của SoSoValue. Cộng DOJE (~8 triệu USD theo tổng hợp hồ sơ SEC cuối tháng 11/2026), tổng tài sản cả ba quỹ còn giao dịch là <b>khoảng 17 triệu USD</b> — vẫn chỉ tương đương ~0,19% vốn hóa DOGE. Con số ~23 triệu USD từng thấy giữa năm 2026 là tổng của cả ba quỹ khi giá DOGE còn cao hơn (DOJE ~13,3 triệu, GDOG ~6,9 triệu, TDOG ~2,8 triệu USD vào giữa tháng 7/2026); phần sụt giảm từ đó tới nay chủ yếu do giá DOGE giảm, không phải do rút vốn ồ ạt — vì thực tế gần như không có dòng tiền nào chảy qua các quỹ này.</p>
+<div class="ftable-wrap"><table class="ftable" aria-label="Các quỹ ETF DOGE tại Mỹ">
+<thead><tr><th>Mã</th><th>Quỹ / đơn vị phát hành</th><th>Niêm yết</th><th>Cấu trúc · phí</th><th>Tài sản ròng</th><th>Trạng thái</th></tr></thead>
+<tbody>
+<tr><td class="tk">DOJE</td><td>REX-Osprey DOGE ETF</td><td>18/9/2025 · Cboe BZX</td><td>Quỹ Đạo luật 1940 · 1,50%</td><td>~8 triệu USD (hồ sơ SEC, cuối 11/2026)</td><td>Đang giao dịch — quỹ DOGE đầu tiên tại Mỹ</td></tr>
+<tr><td class="tk">GDOG</td><td>Grayscale Dogecoin Trust ETF</td><td>24/11/2025 · NYSE Arca</td><td>Grantor trust · 0,35%</td><td>~7,35 triệu USD (27/11/2026)</td><td>Đang giao dịch — giữ phần lớn dòng tiền lũy kế</td></tr>
+<tr><td class="tk">TDOG</td><td>21Shares Dogecoin ETF</td><td>22/1/2026 · Nasdaq</td><td>Grantor trust · 0,50%</td><td>~1,91 triệu USD (23/10/2026)</td><td>Đang giao dịch — quỹ spot duy nhất được Dogecoin Foundation chứng thực</td></tr>
+<tr class="closed"><td class="tk">BWOW</td><td>Bitwise Dogecoin ETF</td><td>26/11/2025 · NYSE Arca</td><td>Grantor trust</td><td>~0,69 triệu USD lúc đóng</td><td><b>Đã thanh lý:</b> công bố 10/9/2026 · ngừng giao dịch 14/10/2026 · trả tiền 22/10/2026</td></tr>
+</tbody></table></div>
+<p class="desc"><b>Dòng tiền:</b> GDOG+TDOG không có dòng ròng trong 5 phiên liên tiếp tới 27/11; dòng tiền duy nhất kể từ 13/10 là rút ròng ~409.000 USD ngày 19/11; dòng vào lũy kế ~14,65 triệu USD. Theo CryptoRank, các quỹ chưa ghi nhận phiên dòng vào dương nào trong chuỗi 30 phiên gần nhất.</p><p class="desc"><b>Dấu hiệu theo dõi:</b> dòng tiền theo phiên/tuần; tổng AUM có vượt mốc tâm lý 50–100 triệu USD không; thêm quỹ nào đóng/mở; chênh lệch dòng tiền DOGE ETF so với BTC/ETH ETF.</p><p class="src"><b>Nguồn/điểm neo:</b> SoSoValue qua Blockchain Reporter và Kriptofoni (27/11/2026); thông cáo thanh lý BWOW của Bitwise (10/9/2026) và hồ sơ 8-K nộp SEC; AUM từng quỹ theo trang phát hành và tổng hợp hồ sơ SEC. <span class="vtag ok">Đã xác minh</span> phạm vi của con số 9,07 triệu USD = GDOG + TDOG.</p></article>
+
+<article class="card detail" id="k6"><div class="d-head"><h3>Kênh 6 · Động lượng meme &amp; bán lẻ</h3></div><div class="d-head"><span class="badge mix">◆ Hai chiều</span><span class="badge">Nhiên liệu ngắn hạn</span></div><p class="desc"><b>Cơ chế:</b> DOGE là meme coin gốc: giá trị đến từ thương hiệu, cộng đồng và khả năng tập trung sự chú ý của bán lẻ. Kênh này có thể bật mạnh khi thanh khoản quay lại hoặc có catalyst xã hội, nhưng cũng tắt nhanh khi thị trường chuyển sang phòng thủ. Ở cuối tháng 11/2026, DOGE giảm 21,5% trong tháng, tâm lý thị trường ở Extreme Fear (19) và RSI 14 ngày khoảng 36,8 — động lượng meme chưa phải lực nâng; nó là ngòi nổ chờ điều kiện thanh khoản. Tuần tới 29/11 là tuần tăng đầu tiên sau 8 tuần giảm liên tiếp — một tín hiệu nguội bớt, chưa phải đảo chiều.</p><p class="desc"><b>Dấu hiệu theo dõi:</b> khối lượng spot 24 giờ (~430–525 triệu USD cuối tháng 11); độ rộng thị trường meme; Fear &amp; Greed; mức độ chú ý xã hội về DOGE; DOGE có vượt BTC trong các phiên risk-on không; số địa chỉ mới (đang giảm mạnh so với cùng kỳ — khoảng −41% theo dữ liệu đầu tháng 11).</p><p class="src"><b>Nguồn/điểm neo:</b> Binance và CoinMarketCap 30/11/2026: DOGE 0,0593 USD, thấp hơn đỉnh 0,7316 USD năm 2021 khoảng 92%; giá nằm dưới cả ba đường trung bình 20/50/200 ngày.</p></article>
+
+<article class="card detail" id="k7"><div class="d-head"><h3>Kênh 7 · Lạm phát cung, không trần</h3></div><div class="d-head"><span class="badge neg">▼ Đè nặng</span><span class="badge">Lực cản dài hạn</span></div><p class="desc"><b>Cơ chế:</b> Khác BTC, DOGE không có trần cung và không halving. Giao thức cộng thêm khoảng 5,26 tỷ DOGE mỗi năm (10.000 DOGE mỗi block, ~1 block/phút), tương đương khoảng 3,3% nguồn cung lưu hành ~156,8 tỷ DOGE hiện tại. Trong pha thanh khoản dồi dào, lạm phát cung bị che bởi dòng tiền mới; trong pha lãi cao, nó là lực cản cấu trúc: nếu cầu không tăng, lượng coin mới và người bán cũ cùng ép giá.</p><p class="desc"><b>Dấu hiệu theo dõi:</b> nguồn cung lưu hành và tốc độ phát hành; khối lượng giao dịch có đủ hấp thụ coin mới không; địa chỉ hoạt động/giao dịch thanh toán có tăng thật không.</p><p class="src"><b>Nguồn/điểm neo:</b> Thông số giao thức DOGE: không trần cung, phát hành thêm khoảng 5,26 tỷ DOGE/năm; cung lưu hành ~156,8 tỷ DOGE (tháng 11/2026). Tỷ lệ ~3,3%/năm tự tính từ hai con số trên.</p></article>
+
+<article class="card detail" id="k8"><div class="d-head"><h3>Kênh 8 · Pháp lý &amp; cấu trúc thị trường</h3></div><div class="d-head"><span class="badge mix">◆ Hai chiều</span><span class="badge">Giảm rủi ro đuôi, chưa tạo cầu</span></div><p class="desc"><b>Cơ chế:</b> Khung pháp lý rõ hơn giúp DOGE bớt rủi ro bị coi là chứng khoán và mở đường cho sản phẩm niêm yết. Nhưng pháp lý rõ không tự tạo người mua: CLARITY vẫn kẹt ở Thượng viện, GENIUS còn phần quy tắc phụ kéo dài sang 2027. Phía hệ sinh thái, mùa thu 2026 có nhiều nhiễu: Dogecoin Foundation chấm dứt giấy phép thương hiệu độc quyền của House of Doge từ 19/10/2026 (hai bên phải đổi tên trước 31/12/2026, kèm khoản thanh toán chấm dứt 400.000 USD); cổ phiếu House of Doge bị Nasdaq đình chỉ từ 3/11 sau 10 phiên liên tiếp đóng cửa ở hoặc dưới 0,10 USD và nay giao dịch OTC; 21Shares chấm dứt thỏa thuận hỗ trợ với House of Doge từ 5/11. Điểm sáng cấu trúc: ngày 21/10/2026 Foundation công bố Dogecoin Labs là đối tác thương mại chính thức mới. Kênh này hiện giảm rủi ro đuôi hơn là tạo lực nâng.</p><p class="desc"><b>Dấu hiệu theo dõi:</b> CLARITY có hồi sinh trước khóa mới không; quy tắc cuối của GENIUS; SEC/CFTC phân loại và hướng dẫn mới; tình trạng các quỹ/đơn vị thương hiệu Doge; Dogecoin Labs có sản phẩm thật không.</p><p class="src"><b>Nguồn/điểm neo:</b> Hồ sơ 8-K của House of Doge và đưa tin thị trường tháng 10–11/2026; bối cảnh CLARITY/GENIUS theo map BTC cùng ngày.</p></article>
+
+<article class="card detail" id="k9"><div class="d-head"><h3>Kênh 9 · Dầu, sốc phi kinh tế &amp; niềm tin thể chế</h3></div><div class="d-head"><span class="badge mix">◆ Hai chiều</span><span class="badge">Biến gác cổng</span></div><p class="desc"><b>Cơ chế:</b> Dầu trên 100 USD đủ lâu sẽ khóa Fed trong thế thắt chặt và làm DOGE chịu thêm một lớp ép thanh khoản. Sau họp OPEC+ 29/11, kết quả là giữ nguyên mục tiêu hiện tại qua quý 1/2027 và hoãn quyết định mức sản lượng 2027; Brent vẫn dưới 100 nên chuỗi trên 100 vẫn bằng 0. Các sốc phi kinh tế như vụ Cloud One hay điều trần Nvidia chưa đủ đổi map, nhưng nếu xác nhận dữ liệu nhạy cảm bị lấy hoặc quy trách nhiệm quốc gia, chúng có thể cộng hưởng thành risk-off và DOGE thường bị bán trước vì beta cao.</p><p class="desc"><b>Dấu hiệu theo dõi:</b> Brent có vượt và giữ trên 100 không; đàm phán Iran/Hormuz; điều trần Nvidia 1–3/12; kết luận điều tra Cloud One/MegaSpeed; phản ứng cổ phiếu cloud/quốc phòng.</p><p class="src"><b>Nguồn/điểm neo:</b> OPEC+ 29/11/2026: giữ nguyên mục tiêu hiện tại qua quý 1/2027, quyết định mức sản lượng 2027 hoãn tới 6/6/2027 hoặc sớm hơn; Brent đóng cửa 27/11 khoảng 95,44 USD. <span class="vtag no">Chưa xác minh:</span> hai con số này lấy từ file tham khảo 30/11, chưa đối chiếu độc lập với nguồn giá dầu tại thời điểm dựng map.</p></article>
+</section>
+
+<section class="block" aria-labelledby="unk-h">
+<h2 class="sec" id="unk-h"><span class="tag">Ẩn số</span> 6 công tắc đảo chiều cho DOGE</h2>
+<p class="sec-sub">DOGE không đảo chiều bền vững chỉ bằng một bài đăng hay một phiên xanh. Các công tắc dưới đây phải bật theo cụm: thanh khoản nới ra, BTC ổn định, dòng tiền ETF xuất hiện và narrative có sản phẩm thật.</p>
+<div class="unk-grid">
+<article class="ucard"><p class="q">?</p><h3>Công tắc 1 — Fed có dừng tăng lãi không?</h3><p>FOMC 9/12 và dot plot 2027 là mốc gần nhất. Nếu Fed tăng 0,25% nhưng tín hiệu dừng rõ ràng, DOGE có thể hồi kỹ thuật; nếu dot plot diều hâu hơn, kênh chủ đạo vẫn đè.</p><p class="when">Mốc kiểm tra: <b>9/12/2026</b></p></article>
+<article class="ucard"><p class="q">?</p><h3>Công tắc 2 — BTC có lấy lại regime không?</h3><p>DOGE cần BTC ngừng tạo đáy thấp hơn và DOGE/BTC ngừng yếu đi. Nếu BTC chỉ hồi yếu trong khi DOGE/BTC tiếp tục rơi, đó là dấu hiệu vốn vẫn né meme.</p><p class="when">Mốc kiểm tra: <b>liên tục, đối chiếu mỗi thứ Hai</b></p></article>
+<article class="ucard"><p class="q">?</p><h3>Công tắc 3 — ETF DOGE có dòng tiền thật không?</h3><p>Một vài phiên dòng vào dương chưa đủ; cần chuỗi dòng vào và AUM tăng rõ rệt. Nếu tổng AUM vẫn quanh 17 triệu USD, hạ tầng chưa thành cầu.</p><p class="when">Mốc kiểm tra: <b>dòng tiền theo tuần</b></p></article>
+<article class="ucard"><p class="q">?</p><h3>Công tắc 4 — X Money có tích hợp DOGE không?</h3><p>Đây là catalyst riêng có thể đổi cấu trúc cầu. Chỉ tin đồn hoặc bài đăng meme không đủ; cần tích hợp thanh toán/tip chính thức và số liệu sử dụng.</p><p class="when">Mốc kiểm tra: <b>chưa có ngày công bố</b></p></article>
+<article class="ucard"><p class="q">?</p><h3>Công tắc 5 — Dầu có vượt 100 đủ lâu không?</h3><p>Brent dưới 100 giữ cửa nới lỏng còn mở. Nếu Brent vượt và giữ trên 100 nhiều tháng, kịch bản C mạnh lên và DOGE chịu thêm ép thanh khoản.</p><p class="when">Mốc kiểm tra: <b>giá Brent theo tuần</b></p></article>
+<article class="ucard"><p class="q">?</p><h3>Công tắc 6 — Đòn bẩy có bị rửa sạch không?</h3><p>Funding âm sâu, OI giảm mạnh và thanh lý long lớn có thể tạo đáy ngắn hạn. Ngược lại, OI còn cao (~760 triệu USD) trong giá yếu là dấu hiệu vị thế chưa được dọn.</p><p class="when">Mốc kiểm tra: <b>OI/funding theo tuần</b></p></article>
+</div>
+</section>
+
+<section class="block" aria-labelledby="next-h">
+<h2 class="sec" id="next-h"><span class="tag">Sắp tới</span> Các mốc sẽ làm rõ dần các ẩn số</h2>
+<div class="card timeline">
+<div class="trow"><span class="d">1–3/12/2026</span><span class="e">Điều trần Quốc hội quanh Nvidia/MegaSpeed và diễn biến điều tra Cloud One: nếu chỉ là thủ tục, map không đổi; nếu có quy trách nhiệm hoặc dữ liệu nhạy cảm bị lấy, kênh sốc phi kinh tế phải nâng lên.</span><span class="st open">Theo dõi</span></div>
+<div class="trow"><span class="d">9/12/2026</span><span class="e">FOMC và dot plot 2027: mốc quyết định kênh chủ đạo. DOGE nhạy với giọng Powell và dot plot hơn với riêng mức tăng 0,25% nếu thị trường đã định giá gần như chắc chắn.</span><span class="st hot">Mốc chính</span></div>
+<div class="trow"><span class="d">10/12/2026</span><span class="e">CPI tháng 11: nếu nóng, kịch bản A cứng thêm; nếu nguội rõ, DOGE có thể có nhịp hồi beta cao nhưng vẫn cần BTC xác nhận.</span><span class="st">Dữ liệu</span></div>
+<div class="trow"><span class="d">31/12/2026</span><span class="e">Hạn đổi tên theo thỏa thuận chấm dứt giấy phép thương hiệu Dogecoin giữa Foundation và House of Doge — mốc phụ của kênh pháp lý/cấu trúc, không phải mốc giá.</span><span class="st">Phụ</span></div>
+<div class="trow"><span class="d">Hằng tuần</span><span class="e">Dòng tiền ETF DOGE, funding/OI phái sinh, DOGE/BTC và khối lượng spot: bốn thước đo cho biết meme có nhiên liệu thật hay chỉ là hồi kỹ thuật.</span><span class="st">Thước đo</span></div>
+</div>
+</section>
+
+<section class="block" aria-labelledby="scen-h">
+<h2 class="sec" id="scen-h"><span class="tag">Kịch bản</span> Bốn kịch bản vĩ mô — hàm ý riêng cho DOGE</h2>
+<div class="scen-grid">
+<article class="card scen bad"><h3>A · Lãi cao lâu hơn</h3><p class="zone">Đang thắng thế · DOGE chịu ép sớm</p><p><b>Điều kiện:</b> lạm phát lõi còn trên 3%, Fed giữ hoặc tăng thêm, USD mạnh, T-Bill trả 4–5%.</p><p><b>Hàm ý cho DOGE:</b> các nhịp hồi dễ bị bán; ETF khó có dòng tiền; DOGE/BTC yếu đi; chỉ các cú sốc narrative ngắn hạn mới tạo sóng, nhưng khó bền nếu BTC không đổi regime.</p></article>
+<article class="card scen good"><h3>B · Thanh khoản quay lại</h3><p class="zone">Cửa sổ DOGE vượt trội</p><p><b>Điều kiện:</b> lạm phát về 2–2,5%, Fed cắt lãi lại, dầu rơi khỏi 100, BTC lấy lại xu hướng và dòng tiền ETF crypto quay lại.</p><p><b>Hàm ý cho DOGE:</b> beta 1,39 và động lượng meme có thể làm DOGE tăng nhanh hơn BTC trong giai đoạn đầu; nhưng lạm phát cung ~3,3%/năm và chốt lời bán lẻ khiến kỷ luật vị thế quan trọng hơn FOMO.</p></article>
+<article class="card scen bad"><h3>C · Đình lạm / thắt chặt kéo dài</h3><p class="zone">Xấu nhất cho DOGE</p><p><b>Điều kiện:</b> dầu trên 100 USD đủ lâu, lạm phát vọt lại, Fed tăng tiếp trong khi tăng trưởng yếu.</p><p><b>Hàm ý cho DOGE:</b> thanh lý dây chuyền và rút thanh khoản meme; DOGE có thể giảm sâu hơn BTC và DOGE/BTC phá đáy. Đây là kịch bản mà mục −70% ở dưới mô tả chi tiết.</p></article>
+<article class="card scen mid"><h3>D · Sốc niềm tin USD/thể chế</h3><p class="zone">Đuôi dài hạn · nhịp đầu vẫn risk-off</p><p><b>Điều kiện:</b> Fed mất độc lập hoặc thế giới ngừng tin trái phiếu/USD; hiện chưa có dấu hiệu đủ mạnh.</p><p><b>Hàm ý cho DOGE:</b> DOGE không phải tài sản trú ẩn. Nhịp đầu của cú sốc thường là bán mọi tài sản rủi ro; chỉ sau khi hoảng loạn thanh khoản qua đi, dòng tiền đầu cơ mới có thể quay lại meme.</p></article>
+</div>
+</section>
+
+<section class="block" aria-labelledby="crash-h">
+<h2 class="sec" id="crash-h"><span class="tag">Kịch bản cực đoan</span> Nếu DOGE giảm thêm −70% từ giá hiện tại thì sao?</h2>
+<div class="card crash">
+<div class="crash-head"><h3>Từ 0,0593 USD xuống <span class="pct">0,0178 USD</span> — vốn hóa còn khoảng 2,8 tỷ USD</h3><p>Lưu ý khác biệt với BTC: tính từ đỉnh 0,7316 USD năm 2021, DOGE <strong>đã giảm khoảng 92%</strong> — phần lớn kịch bản cực đoan “từ đỉnh” đã xảy ra rồi. Mục này xét một nhịp giảm thêm −70% <strong>từ giá 30/11/2026</strong>, theo cùng cách đặt câu hỏi như map BTC. Đây là phân tích chuỗi điều kiện, không phải dự báo.</p></div>
+<div class="crash-stats">
+<div class="crash-stat"><p class="lab">Giá hiện tại</p><p class="val mono" style="color:var(--ink)">0,0593 USD</p><p class="sub">Đóng cửa Binance 30/11/2026</p></div>
+<div class="crash-stat"><p class="lab">Mục tiêu −70%</p><p class="val mono">0,0178 USD</p><p class="sub">Thấp hơn đáy tháng 6/2022 (0,0491) khoảng 64%</p></div>
+<div class="crash-stat"><p class="lab">Vốn hóa tại mục tiêu</p><p class="val mono">~2,8 tỷ USD</p><p class="sub">Từ ~9,3 tỷ USD hiện tại (cung ~156,8 tỷ DOGE)</p></div>
+<div class="crash-stat"><p class="lab">Điều kiện tiên quyết</p><p class="val mono">BTC gãy sâu</p><p class="sub">Với beta 1,39, DOGE gần như không tự giảm −70% nếu BTC đứng yên</p></div>
+</div>
+<div class="crash-body">
+<h4>Thang giá phải đi qua — không nhảy thẳng xuống −70%</h4>
+<div class="ladder">
+<div class="rung now"><p class="p">0,0593</p><p class="t">Giá hiện tại · 30/11/2026</p></div>
+<div class="rung warn"><p class="p">0,0508</p><p class="t">Đáy 21/11/2026 · −14% · mất mốc này là mất đáy thấp nhất từ 2022</p></div>
+<div class="rung warn"><p class="p">0,0491</p><p class="t">Đáy tháng 6/2022 · −17% · vùng đáy của chu kỳ trước</p></div>
+<div class="rung bad"><p class="p">0,0415</p><p class="t">−30% · phá hẳn nền giá 2022–2023, thanh lý long bắt đầu dây chuyền</p></div>
+<div class="rung bad"><p class="p">0,0297</p><p class="t">−50% · vùng giá đầu 2021, trước sóng meme — sự chú ý bán lẻ thường cạn tại đây</p></div>
+<div class="rung target"><p class="p">0,0178</p><p class="t">−70% · mục tiêu của kịch bản · vốn hóa ~2,8 tỷ USD</p></div>
+</div>
+<h4>Chuỗi phải xảy ra, theo đúng thứ tự</h4>
+<div class="chain"><span class="step">Fed tăng + dot plot diều hâu (9/12)</span><span class="arr">→</span><span class="step">BTC phá sâu dưới vùng 58.000</span><span class="arr">→</span><span class="step hot">DOGE/BTC phá đáy, mất 0,0508</span><span class="arr">→</span><span class="step hot">Thanh lý long dây chuyền (OI ~760 triệu USD)</span><span class="arr">→</span><span class="step">Cá voi tiếp tục phân phối</span><span class="arr">→</span><span class="step">ETF rút ròng / thêm quỹ đóng cửa</span><span class="arr">→</span><span class="step">Sự chú ý meme cạn hẳn</span></div>
+<p>Mắt xích đã có sẵn: Fed đang trong thế tăng lãi (kênh 1), BTC yếu (kênh 2), OI chưa được rửa (kênh 3), cá voi đã bán ~750 triệu DOGE từ đầu tháng 11 (kênh 2) và một ETF đã đóng cửa vì thiếu cầu (kênh 5). Mắt xích còn thiếu để chuỗi chạy hết: một cú gãy sâu mới của BTC và đợt thanh lý long đủ lớn. Ngược lại, chỉ cần Fed phát tín hiệu dừng tăng rõ ràng, chuỗi này mất mắt xích đầu tiên.</p>
+<div class="crash-gate"><p><b>Cách đọc:</b> −70% từ giá hiện tại là kịch bản đuôi của kịch bản C, không phải kịch bản trung tâm. Kịch bản trung tâm hiện tại là A: đi ngang–giảm dần trong pha lãi cao, các nhịp hồi bị bán, cho tới khi một trong 6 công tắc đảo chiều bật.</p><p><b>Điểm vô hiệu:</b> Fed dừng tăng và phát tín hiệu cắt lãi; hoặc X Money công bố tích hợp DOGE chính thức; hoặc ETF DOGE có chuỗi dòng vào dương đưa tổng AUM lên vùng 50–100 triệu USD. Bất kỳ điểm nào trong ba điểm này bật, thang giá trên phải vẽ lại.</p></div>
+<p class="crash-fine">Mọi mức giá trong mục này là số học từ giá đóng cửa Binance 30/11/2026 (0,0593 USD) và các đáy lịch sử trên cùng sàn; không phải mức hỗ trợ/kháng cự theo phân tích kỹ thuật và không phải khuyến nghị giao dịch.</p>
+</div>
+</div>
+</section>
+
+<section class="block" aria-labelledby="cc-h">
+<h2 class="sec" id="cc-h"><span class="tag">Kết luận</span> 5 yếu tố quan trọng nhất cần theo dõi</h2>
+<div class="card"><ol class="watch">
+<li><b>Fed và hai công tắc đảo chiều</b> — thất nghiệp 4,5–5% và lạm phát về 2–2,5%. Đây là điều kiện nền để DOGE có chu kỳ bền, không chỉ hồi kỹ thuật. Mốc gần nhất: FOMC 9/12 và CPI 10/12.</li>
+<li><b>BTC regime và DOGE/BTC</b> — với tương quan 0,85 và beta 1,39, DOGE cần BTC ổn định và tỷ giá DOGE/BTC ngừng yếu đi; nếu không, mọi catalyst riêng đều dễ bị thị trường chung nuốt mất.</li>
+<li><b>Dòng tiền ETF DOGE</b> — tổng AUM khoảng 17 triệu USD (cả DOJE) là quá nhỏ để đỡ chu kỳ, và BWOW đã đóng cửa là tiền lệ xấu. Chuỗi dòng vào dương mới là bằng chứng tổ chức bắt đầu phân bổ.</li>
+<li><b>X Money/Musk có sản phẩm thật không</b> — tích hợp thanh toán chính thức mới đổi cấu trúc cầu; bài đăng meme chỉ đổi biến động ngắn hạn.</li>
+<li><b>Đòn bẩy phái sinh và dầu</b> — OI ~760 triệu USD cho biết vị thế chưa được dọn sạch đến đâu; Brent trên 100 đủ lâu sẽ khóa thêm kịch bản thắt chặt.</li>
+</ol></div>
+</section>
+
+<section class="block" aria-labelledby="src-h">
+<h2 class="sec" id="src-h"><span class="tag">Nguồn &amp; giới hạn</span> Bản đồ này dựa trên gì — và số nào chưa chắc</h2>
+<div class="card detail">
+<p class="desc"><b>Khung phân tích:</b> Trang này dùng khung đọc vĩ mô của file tham khảo “map DOGE khung vĩ mô” (30/11/2026) — cùng logic với map BTC: 5 kênh vĩ mô/thị trường chung + 4 kênh riêng của DOGE. Phần khung là cách đọc chủ quan của người biên soạn, không phải quan điểm chính thức của bất kỳ tác giả video nào và không dẫn lời trực tiếp.</p>
+<p class="desc"><b>Đã xác minh tại thời điểm dựng map (30/11/2026, giờ Los Angeles):</b></p>
+<p class="desc">· <b>Giá:</b> nến ngày/tháng DOGE-USDT và BTC-USDT trên Binance — đóng cửa 30/11: DOGE 0,0593 USD, tháng 11 −21,5%, đáy tháng 0,0508 USD; tương quan 90 ngày DOGE–BTC = 0,85 và beta = 1,39 được tự tính lại từ chính dữ liệu này.</p>
+<p class="desc">· <b>ETF:</b> phạm vi bảng SoSoValue (chỉ GDOG + TDOG, tài sản ròng 9,07 triệu USD và dòng vào lũy kế ~14,65 triệu USD tại 27/11; dòng duy nhất từ 13/10 là −409.000 USD ngày 19/11) theo Blockchain Reporter/Kriptofoni; việc Bitwise thanh lý BWOW theo thông cáo của Bitwise ngày 10/9/2026 và hồ sơ 8-K nộp SEC; AUM của DOJE (~8 triệu USD) theo tổng hợp hồ sơ SEC cuối tháng 11/2026; AUM GDOG ~7,35 triệu USD (27/11) và TDOG ~1,91 triệu USD (23/10) theo dữ liệu quỹ.</p>
+<p class="desc">· <b>Phái sinh/tâm lý:</b> OI ~759,63 triệu USD và thanh lý 24 giờ ~2,65 triệu USD theo tổng hợp thị trường 30/11; Fear &amp; Greed = 19 (30/11, alternative.me); cá voi bán ~750 triệu DOGE từ 3/11 theo Santiment.</p>
+<p class="desc"><b>Chưa xác minh độc lập (ghi rõ để không đọc như số chắc chắn):</b> funding ~0,0042%/8 giờ (từ file tham khảo); Brent ~95,44 USD ngày 27/11 và chi tiết quyết định OPEC+ 29/11 (từ file tham khảo); PCE lõi 3,3% và GDP quý 3 sửa 4,3% (theo khung map BTC, công bố 25/11). Các số này cần đối chiếu lại ở lần cập nhật map tiếp theo.</p>
+<p class="desc"><b>Giới hạn:</b> DOGE có biến riêng khó mô hình hóa, đặc biệt là bài đăng của Elon Musk và tâm lý bán lẻ. Bản đồ này không dự báo giá, không đưa mức vào/ra lệnh và không thay thế phân tích kỹ thuật ngắn hạn. Các số liệu ETF/phái sinh thay đổi theo phiên; khi cập nhật map, cần chụp lại tại cùng một mốc thời gian.</p>
+<p class="src"><b>Không phải lời khuyên đầu tư.</b> Trang này là bản đồ phân tích để theo dõi lực tác động và lập kế hoạch; DOGE là tài sản biến động cao, có lạm phát cung và phụ thuộc narrative, nên định cỡ vị thế và quản trị rủi ro quan trọng hơn việc đoán đúng một catalyst ngắn hạn.</p>
+</div>
+</section>
+
+<footer class="page"><h2>Nguồn tham khảo chính</h2>
+<ul>
+<li>Binance — dữ liệu nến DOGE/USDT và BTC/USDT (ngày &amp; tháng), lấy 30/11/2026: <a href="https://data-api.binance.vision/api/v3/klines?symbol=DOGEUSDT&amp;interval=1M&amp;startTime=1609459200000&amp;limit=80">data-api.binance.vision (DOGE, nến tháng)</a></li>
+<li>Bitwise — thông cáo thanh lý BWOW, 10/9/2026: <a href="https://www.nasdaq.com/press-release/bitwise-announces-liquidation-bitwise-dogecoin-etf-nyse-bwow-2026-09-10">nasdaq.com</a> · <a href="https://www.theblock.co/news/markets/2026-09-10-bitwise-shuts-down-dogecoin-etf-less-than-a-year-after-launch-414184?ref=wire.fourthweb.ai">The Block</a> · <a href="https://decrypt.co/377973/bitwise-shuts-dogecoin-etf">Decrypt</a></li>
+<li>SoSoValue qua Blockchain Reporter — ETF DOGE: tài sản ròng và dòng tiền tới 27/11/2026: <a href="https://blockchainreporter.net/dogecoin-price/">blockchainreporter.net/dogecoin-price</a> · <a href="https://www.kriptofoni.com/en/dogecoin-etfs-five-days-zero-net-inflows/">kriptofoni.com</a></li>
+<li>Tổng quan các quỹ DOGE tại Mỹ (DOJE/GDOG/TDOG/BWOW): <a href="https://www.bit.com/knowledge-hub/dogecoin-etf">bit.com/knowledge-hub</a> · <a href="https://zipmex.com/blog/dogecoin-doge-complete-guide-2026/">zipmex.com — Dogecoin Guide 2026</a></li>
+<li>Tổng hợp thị trường DOGE 30/11/2026 (OI, thanh lý, Fear &amp; Greed, cá voi): <a href="https://coinstats.app/ai/a/latest-news-for-dogecoin">coinstats.app — Dogecoin News Today (30 Nov)</a></li>
+<li>File tham khảo khung vĩ mô do người dùng cung cấp: map-doge-khung-vi-mo.html (30/11/2026) — nguồn của khung 9 kênh, kịch bản A–D và các con số ghi “chưa xác minh” ở trên.</li>
+</ul>
+<p>Map yếu tố tác động DOGE · Cập nhật 30/11/2026 (giờ Los Angeles). Cập nhật lại khi Fed/BTC đổi regime, ETF DOGE có dòng tiền thật, X Money có tích hợp crypto chính thức, hoặc dầu chạm ngưỡng 100 USD đủ lâu. Tên file khi gửi: DOGE.</p></footer>
+</div>
+</body>
+</html>
